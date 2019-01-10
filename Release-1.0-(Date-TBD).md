@@ -14,6 +14,10 @@ Provides a common API accross all registries.
 * `GET api/v1/feeds/gemeenten`
 * `GET api/v1/feeds/gemeenten.{format}` (either `.atom` or `.xml`)
 
+## To Be Included
+
+* Combine all Extract functionality into one, stored on S3.
+
 # [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.0.10](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.0.10)
 
 ## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
