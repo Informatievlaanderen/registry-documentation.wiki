@@ -1,0 +1,38 @@
+# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.0.8](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.0.8)
+
+## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
+
+Allows for importing CRAB items into MunicipalityRegistry.
+
+* `POST import-api/v1/crabimport`
+
+## [Extract](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.Extract)
+
+Provides a `.zip` file containing an extract of all municipalities in `.dbf` format. 
+
+* `GET extract-api/v1/extract`
+
+## [Legacy](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.Legacy)
+
+Provides a list of all municipalities, detail info of each municipality, a way to keep synchronized with municipality changes and a BOSA integration point for municipalities.
+
+* `GET legacy-api/v1/gemeenten`
+* `GET legacy-api/v1/gemeenten/{nisCode}`
+* `GET legacy-api/v1/gemeenten/sync`
+* `GET legacy-api/v1/gemeenten/bosa`
+
+## [Caching](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Projections.LastChangedList)
+
+Populates a Redis cache with JSON and XML representations of each municipality to allow for faster detail retrieval.
+
+## To Be Included
+
+* Versions endpoint to see the history of each municipality
+
+# Postal
+
+# StreetName
+
+# Address
+
+# Parcel
