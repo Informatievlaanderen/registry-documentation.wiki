@@ -1,6 +1,18 @@
 # [Public Api](https://github.com/Informatievlaanderen/public-api)
 
-_To be written_
+Provides a common API accross all registries.
+
+## Municipality
+
+* `GET api/v1/gemeenten`
+* `GET api/v1/gemeenten.{format}` (either `.xml` or `.json`)
+* `GET api/v1/gemeenten/{nisCode}`
+* `GET api/v1/gemeenten/{nisCode}.{format}` (either `.xml` or `.json`)
+
+## Sync
+
+* `GET api/v1/feeds/gemeenten`
+* `GET api/v1/feeds/gemeenten.{format}` (either `.atom` or `.xml`)
 
 # [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.0.8](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.0.8)
 
