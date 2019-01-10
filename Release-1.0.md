@@ -1,3 +1,7 @@
+# Public Api
+
+_To be written_
+
 # [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.0.8](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.0.8)
 
 ## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
@@ -31,8 +35,20 @@ Populates a Redis cache with JSON and XML representations of each municipality t
 
 # Postal
 
+_To be written_
+
 # StreetName
+
+_To be written_
 
 # Address
 
+_To be written_
+
 # Parcel
+
+_To be written_
+
+# Building
+
+_To be written_
