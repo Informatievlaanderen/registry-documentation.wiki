@@ -2,14 +2,14 @@
 
 Provides a common API accross all registries.
 
-## Municipality
+## [Municipality](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Municipality)
 
 * `GET api/v1/gemeenten`
 * `GET api/v1/gemeenten.{format}` (either `.xml` or `.json`)
 * `GET api/v1/gemeenten/{nisCode}`
 * `GET api/v1/gemeenten/{nisCode}.{format}` (either `.xml` or `.json`)
 
-## Sync
+## [Sync](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Feeds)
 
 * `GET api/v1/feeds/gemeenten`
 * `GET api/v1/feeds/gemeenten.{format}` (either `.atom` or `.xml`)
