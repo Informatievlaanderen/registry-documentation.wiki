@@ -1,4 +1,4 @@
-# Public Api
+# [Public Api](https://github.com/Informatievlaanderen/public-api)
 
 _To be written_
 
