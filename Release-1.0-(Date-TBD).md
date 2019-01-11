@@ -18,7 +18,7 @@ Provides a common API accross all registries.
 
 * Combine all Extract functionality into one, stored on S3.
 
-# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.0.10](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.0.10)
+# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.1.2](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.1.2)
 
 ## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
 
