@@ -55,6 +55,33 @@ _To be written_
 
 # [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.0.0](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.0.0)
 
+## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
+
+Allows for importing CRAB items into StreetNameRegistry.
+
+* `POST import-api/v1/crabimport`
+
+## [Extract](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Extract)
+
+Provides a `.zip` file containing an extract of all streetnames in `.dbf` format. 
+
+* `GET extract-api/v1/extract`
+
+## [Legacy](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Legacy)
+
+Provides a list of all streetnames, detail info of each streetname, a way to keep synchronized with streetname changes and a BOSA integration point for streetnames.
+
+* `GET legacy-api/v1/straatnamen`
+* `GET legacy-api/v1/straatnamen/{osloId}`
+* `GET legacy-api/v1/straatnamen/sync`
+* `GET legacy-api/v1/straatnamen/bosa`
+
+## [Caching](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Projections.LastChangedList)
+
+Populates a Redis cache with JSON and XML representations of each streetname to allow for faster detail retrieval.
+
+## To Be Included
+
 _To be written_
 
 # Address
