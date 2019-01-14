@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [1.0.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v1.0.0)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [1.0.2](https://github.com/Informatievlaanderen/public-api/releases/tag/v1.0.2)
 
 Provides a common API accross all registries.
 
@@ -8,6 +8,8 @@ Provides a common API accross all registries.
 * `GET api/v1/gemeenten.{format}` (either `.xml` or `.json`)
 * `GET api/v1/gemeenten/{nisCode}`
 * `GET api/v1/gemeenten/{nisCode}.{format}` (either `.xml` or `.json`)
+
+Detail XML and JSON requests are cached for faster retrieval.
 
 ## [Sync](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Feeds)
 
