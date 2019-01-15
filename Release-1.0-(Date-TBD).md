@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [1.0.2](https://github.com/Informatievlaanderen/public-api/releases/tag/v1.0.2)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [1.1.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v1.1.0)
 
 Provides a common API accross all registries.
 
@@ -11,10 +11,21 @@ Provides a common API accross all registries.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
+## [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Streetname)
+
+* `GET api/v1/straatnamen`
+* `GET api/v1/straatnamen.{format}` (either `.xml` or `.json`)
+* `GET api/v1/straatnamen/{osloId}`
+* `GET api/v1/straatnamen/{osloId}.{format}` (either `.xml` or `.json`)
+
+Detail XML and JSON requests are cached for faster retrieval.
+
 ## [Sync](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Feeds)
 
 * `GET api/v1/feeds/gemeenten`
 * `GET api/v1/feeds/gemeenten.{format}` (either `.atom` or `.xml`)
+* `GET api/v1/feeds/straatnamen`
+* `GET api/v1/feeds/straatnamen.{format}` (either `.atom` or `.xml`)
 
 ## To Be Included
 
