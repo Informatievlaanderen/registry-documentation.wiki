@@ -31,7 +31,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 * Combine all Extract functionality into one, stored on S3.
 
-# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.2.1](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.2.1)
+# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.2.2](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.2.2)
 
 ## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
 
@@ -66,7 +66,7 @@ Populates a Redis cache with JSON and XML representations of each municipality t
 
 _To be written_
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.1.1](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.1.1)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.1.2](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.1.2)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
