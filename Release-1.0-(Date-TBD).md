@@ -11,7 +11,16 @@ Provides a common API accross all registries.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
-## [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Streetname)
+## [PostalCode](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PostalCode)
+
+* `GET api/v1/postinfo`
+* `GET api/v1/postinfo.{format}` (either `.xml` or `.json`)
+* `GET api/v1/postinfo/{postCode}`
+* `GET api/v1/postinfo/{postCode}.{format}` (either `.xml` or `.json`)
+
+Detail XML and JSON requests are cached for faster retrieval.
+
+## [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/StreetName)
 
 * `GET api/v1/straatnamen`
 * `GET api/v1/straatnamen.{format}` (either `.xml` or `.json`)
@@ -24,6 +33,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 * `GET api/v1/feeds/gemeenten`
 * `GET api/v1/feeds/gemeenten.{format}` (either `.atom` or `.xml`)
+* `GET api/v1/feeds/postinfo`
+* `GET api/v1/feeds/postinfo.{format}` (either `.atom` or `.xml`)
 * `GET api/v1/feeds/straatnamen`
 * `GET api/v1/feeds/straatnamen.{format}` (either `.atom` or `.xml`)
 
@@ -62,7 +73,7 @@ Populates a Redis cache with JSON and XML representations of each municipality t
 
 * Versions endpoint to see the history of each municipality
 
-# [Postal](https://github.com/Informatievlaanderen/postal-registry)
+# [PostalCode](https://github.com/Informatievlaanderen/postal-registry)
 
 ## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
