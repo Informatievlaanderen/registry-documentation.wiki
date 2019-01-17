@@ -62,7 +62,34 @@ Populates a Redis cache with JSON and XML representations of each municipality t
 
 * Versions endpoint to see the history of each municipality
 
-# Postal
+# [Postal](https://github.com/Informatievlaanderen/postal-registry)
+
+## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
+
+Allows for importing bpost and CRAB items into PostalRegistry.
+
+* `POST import-api/v1/bpostimport`
+* `POST import-api/v1/crabimport`
+
+## [Extract](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.Legacy)
+
+Provides a `.zip` file containing an extract of all postal codes in `.dbf` format. 
+
+* `GET extract-api/v1/extract`
+
+## [Legacy](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.Legacy)
+
+Provides a list of all postal codes, detail info of each postal code and a way to keep synchronized with postal code changes.
+
+* `GET legacy-api/v1/postcodes`
+* `GET legacy-api/v1/postcodes/{postalCode}`
+* `GET legacy-api/v1/postcodes/sync`
+
+## [Caching](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Projections.LastChangedList)
+
+Populates a Redis cache with JSON and XML representations of each postal code to allow for faster detail retrieval.
+
+## To Be Included
 
 _To be written_
 
