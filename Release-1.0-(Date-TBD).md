@@ -177,7 +177,7 @@ Populates a Redis cache with JSON and XML representations of each parcel to allo
 
 ## To Be Included
 
-_To be written_
+* [Syndication endpoint](https://github.com/Informatievlaanderen/parcel-registry/issues/2).
 
 # Building
 
