@@ -20,6 +20,16 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
+## [Parcel](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Parcel)
+
+* `GET api/v1/percelen`
+* `GET api/v1/percelen.{format}` (either `.xml` or `.json`)
+* `GET api/v1/percelen/{perceelId}`
+* `GET api/v1/percelen/{perceelId}.{format}` (either `.xml` or `.json`)
+
+Detail XML and JSON requests are cached for faster retrieval.
+
+
 ## [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/StreetName)
 
 * `GET api/v1/straatnamen`
@@ -41,6 +51,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 ## To Be Included
 
 * Combine all Extract functionality into one, stored on S3.
+* Feed for parcels.
 
 # [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.3.0](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.3.0)
 
@@ -139,7 +150,32 @@ _To be written_
 
 _To be written_
 
-# Parcel
+# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.0.0](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.0.0)
+
+## [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
+
+Allows for importing CRAB items into ParcelRegistry.
+
+* `POST import-api/v1/crabimport`
+
+## [Extract](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.Extract)
+
+Provides a `.zip` file containing an extract of all parcels in `.dbf` format. 
+
+* `GET extract-api/v1/extract`
+
+## [Legacy](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.Legacy)
+
+Provides a list of all parcels and detail info of each parcel.
+
+* `GET legacy-api/v1/percelen`
+* `GET legacy-api/v1/percelen/{caPaKey}`
+
+## [Caching](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Projections.LastChangedList)
+
+Populates a Redis cache with JSON and XML representations of each parcel to allow for faster detail retrieval.
+
+## To Be Included
 
 _To be written_
 
