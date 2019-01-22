@@ -24,8 +24,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 * `GET api/v1/percelen`
 * `GET api/v1/percelen.{format}` (either `.xml` or `.json`)
-* `GET api/v1/percelen/{perceelId}`
-* `GET api/v1/percelen/{perceelId}.{format}` (either `.xml` or `.json`)
+* `GET api/v1/percelen/{capaKey}`
+* `GET api/v1/percelen/{capaKey}.{format}` (either `.xml` or `.json`)
 
 Detail XML and JSON requests are cached for faster retrieval.
 
@@ -169,7 +169,7 @@ Provides a `.zip` file containing an extract of all parcels in `.dbf` format.
 Provides a list of all parcels and detail info of each parcel.
 
 * `GET legacy-api/v1/percelen`
-* `GET legacy-api/v1/percelen/{caPaKey}`
+* `GET legacy-api/v1/percelen/{capaKey}`
 
 ## [Caching](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Projections.LastChangedList)
 
