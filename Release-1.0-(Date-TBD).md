@@ -52,7 +52,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 * Combine all Extract functionality into one, stored on S3.
 * Feed for parcels.
 
-# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.4.2](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.4.2)
+# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.4.3](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.4.3)
 
 ## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
 
