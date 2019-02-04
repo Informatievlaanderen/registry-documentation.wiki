@@ -114,7 +114,7 @@ Populates a Redis cache with JSON and XML representations of each postal code to
 
 _To be written_
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.2.3](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.2.3)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.3.1](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.3.1)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
