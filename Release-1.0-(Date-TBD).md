@@ -52,7 +52,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 * Combine all Extract functionality into one, stored on S3.
 * Feed for parcels.
 
-# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.4.5](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.4.5)
+# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [1.4.6](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v1.4.6)
 
 ## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
 
@@ -83,7 +83,7 @@ Populates a Redis cache with JSON and XML representations of each municipality t
 
 * Versions endpoint to see the history of each municipality
 
-# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.1.4](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.1.4)
+# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.1.5](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.1.5)
 
 ## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
@@ -114,7 +114,7 @@ Populates a Redis cache with JSON and XML representations of each postal code to
 
 _To be written_
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.3.3](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.3.3)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.3.4](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.3.4)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
@@ -149,7 +149,7 @@ _To be written_
 
 _To be written_
 
-# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.0.0](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.0.0)
+# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.0.4](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.0.4)
 
 ## [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
 
