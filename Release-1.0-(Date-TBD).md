@@ -20,21 +20,21 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
-## [Parcel](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Parcel)
-
-* `GET api/v1/percelen`
-* `GET api/v1/percelen.{format}` (either `.xml` or `.json`)
-* `GET api/v1/percelen/{capaKey}`
-* `GET api/v1/percelen/{capaKey}.{format}` (either `.xml` or `.json`)
-
-Detail XML and JSON requests are cached for faster retrieval.
-
 ## [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/StreetName)
 
 * `GET api/v1/straatnamen`
 * `GET api/v1/straatnamen.{format}` (either `.xml` or `.json`)
 * `GET api/v1/straatnamen/{osloId}`
 * `GET api/v1/straatnamen/{osloId}.{format}` (either `.xml` or `.json`)
+
+Detail XML and JSON requests are cached for faster retrieval.
+
+## [Parcel](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Parcel)
+
+* `GET api/v1/percelen`
+* `GET api/v1/percelen.{format}` (either `.xml` or `.json`)
+* `GET api/v1/percelen/{capaKey}`
+* `GET api/v1/percelen/{capaKey}.{format}` (either `.xml` or `.json`)
 
 Detail XML and JSON requests are cached for faster retrieval.
 
