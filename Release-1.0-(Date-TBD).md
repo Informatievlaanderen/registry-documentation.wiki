@@ -145,9 +145,33 @@ Populates a Redis cache with JSON and XML representations of each streetname to 
 
 _To be written_
 
-# Address
+# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.0.3](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.0.3)
 
-_To be written_
+## [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
+
+Allows for importing CRAB items into AddressRegistry.
+
+* `POST import-api/v1/crabimport`
+
+## [Extract](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Extract)
+
+Provides a `.zip` file containing an extract of all address in `.dbf`, `.shp` and `.shx` format. 
+
+* `GET extract-api/v1/extract`
+
+## [Legacy](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Legacy)
+
+Provides a list of all addresses, detail info of each address, a way to keep synchronized with address changes and a BOSA integration point for addresses.
+
+* `GET legacy-api/v1/adressen`
+* `GET legacy-api/v1/adressen/{adresId}`
+* `GET legacy-api/v1/adressen/sync`
+* `GET legacy-api/v1/adressen/bosa`
+* `GET legacy-api/v1/adressen/bosa/adresvoorstellingen`
+
+## [Caching](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Projections.LastChangedList)
+
+Populates a Redis cache with JSON and XML representations of each address to allow for faster detail retrieval.
 
 # [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.0.4](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.0.4)
 
