@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.0.3](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.0.3)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.1.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.1.0)
 
 Provides a common API accross all registries.
 
@@ -29,6 +29,15 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
+## [Address](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Address)
+
+* `GET api/v1/adressen`
+* `GET api/v1/adressen.{format}` (either `.xml` or `.json`)
+* `GET api/v1/adressen/{osloId}`
+* `GET api/v1/adressen/{osloId}.{format}` (either `.xml` or `.json`)
+
+Detail XML and JSON requests are cached for faster retrieval.
+
 ## [Parcel](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Parcel)
 
 * `GET api/v1/percelen`
@@ -46,6 +55,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 * `GET api/v1/feeds/postinfo.{format}` (either `.atom` or `.xml`)
 * `GET api/v1/feeds/straatnamen`
 * `GET api/v1/feeds/straatnamen.{format}` (either `.atom` or `.xml`)
+* `GET api/v1/feeds/adressen`
+* `GET api/v1/feeds/adressen.{format}` (either `.atom` or `.xml`)
 
 ## To Be Included
 
