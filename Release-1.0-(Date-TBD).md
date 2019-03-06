@@ -83,7 +83,7 @@ Populates a Redis cache with JSON and XML representations of each municipality t
 
 * Versions endpoint to see the history of each municipality
 
-# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.1.5](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.1.5)
+# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.1.9](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.1.9)
 
 ## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
