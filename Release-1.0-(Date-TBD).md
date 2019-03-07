@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.1.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.1.0)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.2.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.2.0)
 
 Provides a common API accross all registries.
 
