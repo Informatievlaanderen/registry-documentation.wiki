@@ -24,8 +24,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 * `GET api/v1/straatnamen`
 * `GET api/v1/straatnamen.{format}` (either `.xml` or `.json`)
-* `GET api/v1/straatnamen/{osloId}`
-* `GET api/v1/straatnamen/{osloId}.{format}` (either `.xml` or `.json`)
+* `GET api/v1/straatnamen/{straatnaamId}`
+* `GET api/v1/straatnamen/{straatnaamId}.{format}` (either `.xml` or `.json`)
 
 Detail XML and JSON requests are cached for faster retrieval.
 
@@ -33,8 +33,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 * `GET api/v1/adressen`
 * `GET api/v1/adressen.{format}` (either `.xml` or `.json`)
-* `GET api/v1/adressen/{osloId}`
-* `GET api/v1/adressen/{osloId}.{format}` (either `.xml` or `.json`)
+* `GET api/v1/adressen/{adresId}`
+* `GET api/v1/adressen/{adresId}.{format}` (either `.xml` or `.json`)
 
 Detail XML and JSON requests are cached for faster retrieval.
 
@@ -145,13 +145,13 @@ Allows for importing CRAB items into StreetNameRegistry.
 
 ## [Extract](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Extract)
 
-Provides a `.zip` file containing an extract of all streetnames in `.dbf` format. 
+Provides a `.zip` file containing an extract of all street names in `.dbf` format. 
 
 * `GET extract-api/v1/extract`
 
 ## [Legacy](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Legacy)
 
-Provides a list of all streetnames, detail info of each streetname, a way to keep synchronized with streetname changes and a BOSA integration point for streetnames.
+Provides a list of all street names, detail info of each street name, a way to keep synchronized with street name changes and a BOSA integration point for street names.
 
 * `GET legacy-api/v1/straatnamen`
 * `GET legacy-api/v1/straatnamen/{osloId}`
@@ -160,7 +160,7 @@ Provides a list of all streetnames, detail info of each streetname, a way to kee
 
 ## [Caching](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Projections.LastChangedList)
 
-Populates a Redis cache with JSON and XML representations of each streetname to allow for faster detail retrieval.
+Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
 ## To Be Included
 
@@ -185,7 +185,7 @@ Provides a `.zip` file containing an extract of all address in `.dbf`, `.shp` an
 Provides a list of all addresses, detail info of each address, a way to keep synchronized with address changes and a BOSA integration point for addresses.
 
 * `GET legacy-api/v1/adressen`
-* `GET legacy-api/v1/adressen/{adresId}`
+* `GET legacy-api/v1/adressen/{addressId}`
 * `GET legacy-api/v1/adressen/sync`
 * `GET legacy-api/v1/adressen/bosa`
 * `GET legacy-api/v1/adressen/bosa/adresvoorstellingen`
