@@ -83,7 +83,7 @@ Allows for importing CRAB items into MunicipalityRegistry.
 
 ## [Extract](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.Extract)
 
-Provides a `.zip` file containing an extract of all municipalities in `.dbf` format. 
+Provides a `.zip` file containing an extract of all municipalities in `.dbf` format.
 
 * `GET extract-api/v1/extract`
 
@@ -104,7 +104,7 @@ Populates a Redis cache with JSON and XML representations of each municipality t
 
 * Versions endpoint to see the history of each municipality
 
-# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.1.9](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.1.9)
+# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.6.1](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.6.1)
 
 ## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
@@ -115,7 +115,7 @@ Allows for importing bpost and CRAB items into PostalRegistry.
 
 ## [Extract](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.Legacy)
 
-Provides a `.zip` file containing an extract of all postal codes in `.dbf` format. 
+Provides a `.zip` file containing an extract of all postal codes in `.dbf` format.
 
 * `GET extract-api/v1/extract`
 
@@ -145,7 +145,7 @@ Allows for importing CRAB items into StreetNameRegistry.
 
 ## [Extract](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Extract)
 
-Provides a `.zip` file containing an extract of all street names in `.dbf` format. 
+Provides a `.zip` file containing an extract of all street names in `.dbf` format.
 
 * `GET extract-api/v1/extract`
 
@@ -176,7 +176,7 @@ Allows for importing CRAB items into AddressRegistry.
 
 ## [Extract](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Extract)
 
-Provides a `.zip` file containing an extract of all address in `.dbf`, `.shp` and `.shx` format. 
+Provides a `.zip` file containing an extract of all address in `.dbf`, `.shp` and `.shx` format.
 
 * `GET extract-api/v1/extract`
 
@@ -204,7 +204,7 @@ Allows for importing CRAB items into ParcelRegistry.
 
 ## [Extract](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.Extract)
 
-Provides a `.zip` file containing an extract of all parcels in `.dbf` format. 
+Provides a `.zip` file containing an extract of all parcels in `.dbf` format.
 
 * `GET extract-api/v1/extract`
 
