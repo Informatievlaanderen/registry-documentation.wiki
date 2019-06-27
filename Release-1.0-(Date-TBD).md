@@ -4,6 +4,8 @@ Provides a common API accross all registries.
 
 ## [Municipality](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Municipality)
 
+> https://api.basisregisters.vlaanderen/v1/gemeenten/
+
 * `GET api/v1/gemeenten`
 * `GET api/v1/gemeenten.{format}` (either `.xml` or `.json`)
 * `GET api/v1/gemeenten/{nisCode}`
@@ -13,6 +15,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 ## [PostalCode](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PostalCode)
 
+> https://api.basisregisters.vlaanderen/v1/postinfo/
+
 * `GET api/v1/postinfo`
 * `GET api/v1/postinfo.{format}` (either `.xml` or `.json`)
 * `GET api/v1/postinfo/{postCode}`
@@ -21,6 +25,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 Detail XML and JSON requests are cached for faster retrieval.
 
 ## [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/StreetName)
+
+> https://api.basisregisters.vlaanderen/v1/straatnamen/
 
 * `GET api/v1/straatnamen`
 * `GET api/v1/straatnamen.{format}` (either `.xml` or `.json`)
@@ -73,7 +79,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 * Combine all Extract functionality into one, stored on S3.
 
-# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.6.3](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.6.2)
+# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.6.3](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.6.3)
 
 ## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
 
@@ -104,7 +110,7 @@ Populates a Redis cache with JSON and XML representations of each municipality t
 
 * Versions endpoint to see the history of each municipality
 
-# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.6.1](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.6.1)
+# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.6.2](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.6.2)
 
 ## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
@@ -135,7 +141,7 @@ Populates a Redis cache with JSON and XML representations of each postal code to
 
 _To be written_
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.8.1](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.8.1)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.8.2](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.8.2)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
