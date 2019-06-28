@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.14.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.14.0)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.19.1](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.19.1)
 
 Provides a common API accross all registries.
 
@@ -41,6 +41,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 * `GET api/v1/adressen.{format}` (either `.xml` or `.json`)
 * `GET api/v1/adressen/{adresId}`
 * `GET api/v1/adressen/{adresId}.{format}` (either `.xml` or `.json`)
+* `GET api/v1/adresmatch`
+* `GET api/v1/adresmatch.{format}` (either `.xml` or `.json`)
 
 Detail XML and JSON requests are cached for faster retrieval.
 
@@ -188,13 +190,16 @@ Provides a `.zip` file containing an extract of all address in `.dbf`, `.shp` an
 
 ## [Legacy](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Legacy)
 
-Provides a list of all addresses, detail info of each address, a way to keep synchronized with address changes and a BOSA integration point for addresses.
+Provides a list of all addresses, detail info of each address, a way to keep synchronized with address changes, a BOSA integration point for addresses, a way to match addresses to an address identifier, a list of all crab sub-addresses and a list of all crab house numbers.
 
+* `GET legacy-api/v1/adresmatch`
 * `GET legacy-api/v1/adressen`
 * `GET legacy-api/v1/adressen/{addressId}`
 * `GET legacy-api/v1/adressen/sync`
 * `GET legacy-api/v1/adressen/bosa`
 * `GET legacy-api/v1/adressen/bosa/adresvoorstellingen`
+* `GET legacy-api/v1/crabsubadressen`
+* `GET legacy-api/v1/crabhuisnummers`
 
 ## [Caching](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Projections.LastChangedList)
 
