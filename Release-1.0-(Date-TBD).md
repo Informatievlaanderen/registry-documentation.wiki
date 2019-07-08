@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.19.2](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.19.2)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.24.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.24.0)
 
 > https://docs.basisregisters.vlaanderen/  
 > https://api.basisregisters.vlaanderen/
@@ -84,7 +84,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 * Combine all Extract functionality into one, stored on S3.
 
-# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.6.4](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.6.4)
+# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.7.0](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.7.0)
 
 ## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
 
@@ -115,7 +115,7 @@ Populates a Redis cache with JSON and XML representations of each municipality t
 
 * Versions endpoint to see the history of each municipality
 
-# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.6.3](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.6.3)
+# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.7.0](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.7.0)
 
 ## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
@@ -146,7 +146,7 @@ Populates a Redis cache with JSON and XML representations of each postal code to
 
 _To be written_
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.8.3](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.8.3)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.9.0](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.9.0)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
@@ -177,7 +177,7 @@ Populates a Redis cache with JSON and XML representations of each street name to
 
 _To be written_
 
-# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.0.8](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.0.8)
+# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.5.1](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.5.1)
 
 ## [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
