@@ -1,6 +1,6 @@
 # [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.24.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.24.0)
 
-> https://docs.basisregisters.vlaanderen/
+> https://docs.basisregisters.vlaanderen/  
 > https://api.basisregisters.vlaanderen/
 
 Provides a common API accross all registries.
