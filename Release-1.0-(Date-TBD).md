@@ -1,6 +1,6 @@
 # [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.24.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.24.0)
 
-> https://docs.basisregisters.vlaanderen/  
+> https://docs.basisregisters.vlaanderen/
 > https://api.basisregisters.vlaanderen/
 
 Provides a common API accross all registries.
@@ -40,12 +40,16 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 ## [Address](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Address)
 
+* `GET api/v1/adresmatch`
+* `GET api/v1/adresmatch.{format}` (either `.xml` or `.json`)
 * `GET api/v1/adressen`
 * `GET api/v1/adressen.{format}` (either `.xml` or `.json`)
 * `GET api/v1/adressen/{adresId}`
 * `GET api/v1/adressen/{adresId}.{format}` (either `.xml` or `.json`)
-* `GET api/v1/adresmatch`
-* `GET api/v1/adresmatch.{format}` (either `.xml` or `.json`)
+* `GET api/v1/crabhuisnummers`
+* `GET api/v1/crabhuisnummers.{format}` (either `.xml` or `.json`)
+* `GET api/v1/crabsubadressen`
+* `GET api/v1/crabsubadressen.{format}` (either `.xml` or `.json`)
 
 Detail XML and JSON requests are cached for faster retrieval.
 
