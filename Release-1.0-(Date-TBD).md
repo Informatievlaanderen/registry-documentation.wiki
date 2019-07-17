@@ -200,7 +200,7 @@ Provides a list of all addresses, detail info of each address, a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each address to allow for faster detail retrieval.
 
-# [Building](https://github.com/Informatievlaanderen/building-registry) - [1.4.1](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.4.1)
+# [Building](https://github.com/Informatievlaanderen/building-registry) - [1.4.4](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.4.4)
 
 ## [Import](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.CrabImport)
 
@@ -228,7 +228,7 @@ Provides a list of all buildings, a list of all building units, detail info of e
 
 Populates a Redis cache with JSON and XML representations of each building and building unit to allow for faster detail retrieval.
 
-# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.9.1](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.9.1)
+# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.9.3](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.9.3)
 
 ## [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
 
