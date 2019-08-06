@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.26.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.26.0)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.27.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.27.0)
 
 > https://docs.basisregisters.vlaanderen/
 > https://api.basisregisters.vlaanderen/
@@ -40,6 +40,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 ## [Address](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Address)
 
+> https://api.basisregisters.vlaanderen/v1/adressen/
+
 * `GET api/v1/adresmatch`
 * `GET api/v1/adresmatch.{format}` (either `.xml` or `.json`)
 * `GET api/v1/adressen`
@@ -63,6 +65,8 @@ Detail XML and JSON requests are cached for faster retrieval.
 Detail XML and JSON requests are cached for faster retrieval.
 
 ## [PublicService](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PublicService)
+
+> https://api.basisregisters.vlaanderen/v1/dienstverleningen/
 
 * `GET api/v1/dienstverleningen`
 * `GET api/v1/dienstverleningen.{format}` (either `.xml` or `.json`)
@@ -142,7 +146,7 @@ Provides a list of all postal codes, detail info of each postal code and a way t
 
 Populates a Redis cache with JSON and XML representations of each postal code to allow for faster detail retrieval.
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.10.3](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.10.3)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.10.4](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.10.4)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
@@ -228,7 +232,7 @@ Provides a list of all buildings, a list of all building units, detail info of e
 
 Populates a Redis cache with JSON and XML representations of each building and building unit to allow for faster detail retrieval.
 
-# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.9.3](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.9.3)
+# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.9.4](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.9.4)
 
 ## [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
 
@@ -253,3 +257,44 @@ Provides a list of all parcels, detail info of each parcel and a way to keep syn
 ## [Caching](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Projections.LastChangedList)
 
 Populates a Redis cache with JSON and XML representations of each parcel to allow for faster detail retrieval.
+
+# [PublicService](https://github.com/Informatievlaanderen/publicservice-registry) - [1.7.2](https://github.com/Informatievlaanderen/publicservice-registry/releases/tag/v1.7.2)
+
+## [Backoffice Api](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.Api.Backoffice)
+
+Provides various services related to the administration of public services.
+
+* `GET api/v1/ipdc/{changedSince}`
+* `GET api/v1/ipdc/product/{id}`
+* `PUT api/v1/dienstverleningen/{id}/ipdccode`
+
+* `GET api/v1/alternatievebenamingstypes`
+* `GET api/v1/dienstverleningen/{id}/alternatievebenamingen`
+* `PATCH api/v1/dienstverleningen/{id}/alternatievebenamingen`
+
+* `PUT api/v1/dienstverleningen/{id}/wetgevenddocument`
+
+* `GET api/v1/levensloopfasetypes`
+* `GET api/v1/dienstverleningen/{id}/levensloop/fases`
+* `GET api/v1/dienstverleningen/{id}/levensloop/fases/{faseId}`
+* `POST api/v1/dienstverleningen/{id}/levensloop/fases`
+* `PUT api/v1/dienstverleningen/{id}/levensloop/fases/{faseId}`
+* `DELETE api/v1/dienstverleningen/{id}/levensloop/fases/{faseId}`
+
+* `GET api/v1/dienstverleningen`
+* `POST api/v1/dienstverleningen`
+* `GET api/v1/dienstverleningen/{id}`
+* `PUT api/v1/dienstverleningen/{id}`
+* `DELETE api/v1/dienstverleningen/{id}`
+
+## [Orafin Upload](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.OrafinUpload)
+
+Pushes a list of all public services to Orafin.
+
+## [Caching](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.Projections.LastChangedList)
+
+Populates a Redis cache with JSON and XML representations of each public service to allow for faster detail retrieval.
+
+## [Backoffice UI](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.UI)
+
+Provides a UI to talk to the Backoffice Api in order to facilitate administration of public services.
