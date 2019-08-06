@@ -146,7 +146,7 @@ Provides a list of all postal codes, detail info of each postal code and a way t
 
 Populates a Redis cache with JSON and XML representations of each postal code to allow for faster detail retrieval.
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.10.4](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.10.4)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.10.5](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.10.5)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
@@ -232,7 +232,7 @@ Provides a list of all buildings, a list of all building units, detail info of e
 
 Populates a Redis cache with JSON and XML representations of each building and building unit to allow for faster detail retrieval.
 
-# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.9.4](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.9.4)
+# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.9.5](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.9.5)
 
 ## [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
 
@@ -258,7 +258,7 @@ Provides a list of all parcels, detail info of each parcel and a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each parcel to allow for faster detail retrieval.
 
-# [PublicService](https://github.com/Informatievlaanderen/publicservice-registry) - [1.7.2](https://github.com/Informatievlaanderen/publicservice-registry/releases/tag/v1.7.2)
+# [PublicService](https://github.com/Informatievlaanderen/publicservice-registry) - [1.8.0](https://github.com/Informatievlaanderen/publicservice-registry/releases/tag/v1.8.0)
 
 ## [Backoffice Api](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.Api.Backoffice)
 
