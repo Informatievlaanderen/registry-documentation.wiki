@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.27.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.27.0)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.28.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.28.0)
 
 > https://docs.basisregisters.vlaanderen/
 > https://api.basisregisters.vlaanderen/
@@ -119,7 +119,7 @@ Provides a list of all municipalities, detail info of each municipality, a way t
 
 Populates a Redis cache with JSON and XML representations of each municipality to allow for faster detail retrieval.
 
-# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.8.0](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.8.0)
+# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.8.2](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.8.2)
 
 ## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
@@ -146,7 +146,7 @@ Provides a list of all postal codes, detail info of each postal code and a way t
 
 Populates a Redis cache with JSON and XML representations of each postal code to allow for faster detail retrieval.
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.10.5](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.10.5)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.10.6](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.10.6)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
@@ -173,7 +173,7 @@ Provides a list of all street names, detail info of each street name, a way to k
 
 Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
-# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.6.2](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.6.2)
+# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.7.0](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.7.0)
 
 ## [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
