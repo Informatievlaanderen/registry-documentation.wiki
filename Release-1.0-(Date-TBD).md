@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.30.2](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.30.2)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.30.3](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.30.3)
 
 > https://docs.basisregisters.vlaanderen/
 > https://api.basisregisters.vlaanderen/
