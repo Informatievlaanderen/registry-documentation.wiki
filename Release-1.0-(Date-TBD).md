@@ -1,4 +1,4 @@
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.32.5](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.32.5)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.33.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.33.0)
 
 > https://docs.basisregisters.vlaanderen/<br/>
 > https://api.basisregisters.vlaanderen/
@@ -119,7 +119,7 @@ Provides a list of all municipalities, detail info of each municipality, a way t
 
 Populates a Redis cache with JSON and XML representations of each municipality to allow for faster detail retrieval.
 
-# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.11.8](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.11.8)
+# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.11.9](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.11.9)
 
 ## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
@@ -146,7 +146,7 @@ Provides a list of all postal codes, detail info of each postal code and a way t
 
 Populates a Redis cache with JSON and XML representations of each postal code to allow for faster detail retrieval.
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.14.8](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.14.8)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.14.9](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.14.9)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
@@ -204,7 +204,7 @@ Provides a list of all addresses, detail info of each address, a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each address to allow for faster detail retrieval.
 
-# [Building](https://github.com/Informatievlaanderen/building-registry) - [1.9.6](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.9.6)
+# [Building](https://github.com/Informatievlaanderen/building-registry) - [1.9.7](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.9.7)
 
 ## [Import](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.CrabImport)
 
@@ -232,7 +232,7 @@ Provides a list of all buildings, a list of all building units, detail info of e
 
 Populates a Redis cache with JSON and XML representations of each building and building unit to allow for faster detail retrieval.
 
-# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.13.10](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.13.10)
+# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [1.13.11](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v1.13.11)
 
 ## [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
 
