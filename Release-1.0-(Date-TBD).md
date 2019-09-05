@@ -204,7 +204,7 @@ Provides a list of all addresses, detail info of each address, a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each address to allow for faster detail retrieval.
 
-# [Building](https://github.com/Informatievlaanderen/building-registry) - [1.9.7](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.9.7)
+# [Building](https://github.com/Informatievlaanderen/building-registry) - [1.9.8](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.9.8)
 
 ## [Import](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.CrabImport)
 
@@ -258,7 +258,7 @@ Provides a list of all parcels, detail info of each parcel and a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each parcel to allow for faster detail retrieval.
 
-# [PublicService](https://github.com/Informatievlaanderen/publicservice-registry) - [1.10.2](https://github.com/Informatievlaanderen/publicservice-registry/releases/tag/v1.10.2)
+# [PublicService](https://github.com/Informatievlaanderen/publicservice-registry) - [1.10.3](https://github.com/Informatievlaanderen/publicservice-registry/releases/tag/v1.10.3)
 
 ## [Backoffice Api](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.Api.Backoffice)
 
