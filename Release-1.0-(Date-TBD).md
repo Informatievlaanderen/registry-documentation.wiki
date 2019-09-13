@@ -146,7 +146,7 @@ Provides a list of all postal codes, detail info of each postal code and a way t
 
 Populates a Redis cache with JSON and XML representations of each postal code to allow for faster detail retrieval.
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.15.1](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.15.1)
+# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.15.3](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.15.3)
 
 ## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
@@ -173,7 +173,7 @@ Provides a list of all street names, detail info of each street name, a way to k
 
 Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
-# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.13.1](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.13.1)
+# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.13.3](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.13.3)
 
 ## [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
