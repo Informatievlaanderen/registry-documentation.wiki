@@ -1,10 +1,10 @@
-# [Site](https://github.com/Informatievlaanderen/base-registries) - [1.0.0](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.0.0)
+# [Site](https://github.com/Informatievlaanderen/base-registries) - [1.0.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.0.1)
 
 > https://basisregisters.vlaanderen/
 
 Provides the entry point to the wonderful world of the Base Registries.
 
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.35.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.35.0)
+# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.35.4](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.35.4)
 
 > https://docs.basisregisters.vlaanderen/<br/>
 > https://api.basisregisters.vlaanderen/
@@ -179,7 +179,7 @@ Provides a list of all street names, detail info of each street name, a way to k
 
 Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
-# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.15.4](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.15.4)
+# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.15.5](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.15.5)
 
 ## [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
@@ -210,7 +210,7 @@ Provides a list of all addresses, detail info of each address, a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each address to allow for faster detail retrieval.
 
-# [Building](https://github.com/Informatievlaanderen/building-registry) - [1.12.0](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.12.0)
+# [Building](https://github.com/Informatievlaanderen/building-registry) - [1.12.1](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.12.1)
 
 ## [Import](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.CrabImport)
 
