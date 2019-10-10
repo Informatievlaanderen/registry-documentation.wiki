@@ -1,17 +1,19 @@
-# [Site](https://github.com/Informatievlaanderen/base-registries) - [1.12.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.12.1)
+# Release 1.6 (Date TBD)
+
+## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.12.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.12.1)
 
 > https://basisregisters.vlaanderen/
 
 Provides the entry point to the wonderful world of the Base Registries.
 
-# [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.38.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.38.0)
+## [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.38.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.38.0)
 
 > https://docs.basisregisters.vlaanderen/<br/>
 > https://api.basisregisters.vlaanderen/
 
 Provides a common API accross all registries.
 
-## [Municipality](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Municipality)
+### [Municipality](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Municipality)
 
 > https://api.basisregisters.vlaanderen/v1/gemeenten/
 
@@ -22,7 +24,7 @@ Provides a common API accross all registries.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
-## [PostalCode](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PostalCode)
+### [PostalCode](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PostalCode)
 
 > https://api.basisregisters.vlaanderen/v1/postinfo/
 
@@ -33,7 +35,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
-## [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/StreetName)
+### [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/StreetName)
 
 > https://api.basisregisters.vlaanderen/v1/straatnamen/
 
@@ -44,7 +46,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
-## [Address](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Address)
+### [Address](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Address)
 
 > https://api.basisregisters.vlaanderen/v1/adressen/
 
@@ -61,7 +63,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
-## [Parcel](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Parcel)
+### [Parcel](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Parcel)
 
 * `GET api/v1/percelen`
 * `GET api/v1/percelen.{format}` (either `.xml` or `.json`)
@@ -70,7 +72,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
-## [PublicService](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PublicService)
+### [PublicService](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PublicService)
 
 > https://api.basisregisters.vlaanderen/v1/dienstverleningen/
 
@@ -81,7 +83,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
-## [Sync](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Feeds)
+### [Sync](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Feeds)
 
 * `GET api/v1/feeds/gemeenten`
 * `GET api/v1/feeds/gemeenten.{format}` (either `.atom` or `.xml`)
@@ -94,25 +96,25 @@ Detail XML and JSON requests are cached for faster retrieval.
 * `GET api/v1/feeds/percelen`
 * `GET api/v1/feeds/percelen.{format}` (either `.atom` or `.xml`)
 
-## To Be Included
+### To Be Included
 
 * Combine all Extract functionality into one, stored on S3.
 
-# [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.15.2](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.15.2)
+## [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.15.2](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.15.2)
 
-## [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
+### [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
 
 Allows for importing CRAB items into MunicipalityRegistry.
 
 * `POST import-api/v1/crabimport`
 
-## [Extract](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.Extract)
+### [Extract](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.Extract)
 
 Provides a `.zip` file containing an extract of all municipalities in `.dbf` format.
 
 * `GET extract-api/v1/extract`
 
-## [Legacy](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.Legacy)
 
 Provides a list of all municipalities, detail info of each municipality, a way to keep synchronized with municipality changes and a BOSA integration point for municipalities.
 
@@ -121,26 +123,26 @@ Provides a list of all municipalities, detail info of each municipality, a way t
 * `GET legacy-api/v1/gemeenten/sync`
 * `GET legacy-api/v1/gemeenten/bosa`
 
-## [Caching](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Projections.LastChangedList)
+### [Caching](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Projections.LastChangedList)
 
 Populates a Redis cache with JSON and XML representations of each municipality to allow for faster detail retrieval.
 
-# [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.14.1](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.14.1)
+## [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.14.1](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.14.1)
 
-## [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
+### [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
 Allows for importing bpost and CRAB items into PostalRegistry.
 
 * `POST import-api/v1/bpostimport`
 * `POST import-api/v1/crabimport`
 
-## [Extract](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.Legacy)
+### [Extract](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.Legacy)
 
 Provides a `.zip` file containing an extract of all postal codes in `.dbf` format.
 
 * `GET extract-api/v1/extract`
 
-## [Legacy](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.Legacy)
 
 Provides a list of all postal codes, detail info of each postal code and a way to keep synchronized with postal code changes.
 
@@ -148,25 +150,25 @@ Provides a list of all postal codes, detail info of each postal code and a way t
 * `GET legacy-api/v1/postcodes/{postalCode}`
 * `GET legacy-api/v1/postcodes/sync`
 
-## [Caching](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Projections.LastChangedList)
+### [Caching](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Projections.LastChangedList)
 
 Populates a Redis cache with JSON and XML representations of each postal code to allow for faster detail retrieval.
 
-# [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.17.3](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.17.3)
+## [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.17.3](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.17.3)
 
-## [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
+### [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
 Allows for importing CRAB items into StreetNameRegistry.
 
 * `POST import-api/v1/crabimport`
 
-## [Extract](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Extract)
+### [Extract](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Extract)
 
 Provides a `.zip` file containing an extract of all street names in `.dbf` format.
 
 * `GET extract-api/v1/extract`
 
-## [Legacy](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Legacy)
 
 Provides a list of all street names, detail info of each street name, a way to keep synchronized with street name changes and a BOSA integration point for street names.
 
@@ -175,25 +177,25 @@ Provides a list of all street names, detail info of each street name, a way to k
 * `GET legacy-api/v1/straatnamen/sync`
 * `GET legacy-api/v1/straatnamen/bosa`
 
-## [Caching](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Projections.LastChangedList)
+### [Caching](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Projections.LastChangedList)
 
 Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
-# [Address](https://github.com/Informatievlaanderen/address-registry) - [1.16.6](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.16.6)
+## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.16.6](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.16.6)
 
-## [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
+### [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
 Allows for importing CRAB items into AddressRegistry.
 
 * `POST import-api/v1/crabimport`
 
-## [Extract](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Extract)
+### [Extract](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Extract)
 
 Provides a `.zip` file containing an extract of all addresses in `.dbf`, `.shp` and `.shx` format.
 
 * `GET extract-api/v1/extract`
 
-## [Legacy](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Legacy)
 
 Provides a list of all addresses, detail info of each address, a way to keep synchronized with address changes, a BOSA integration point for addresses, a way to match addresses to an address identifier, a list of all crab sub-addresses and a list of all crab house numbers.
 
@@ -206,25 +208,25 @@ Provides a list of all addresses, detail info of each address, a way to keep syn
 * `GET legacy-api/v1/crabsubadressen`
 * `GET legacy-api/v1/crabhuisnummers`
 
-## [Caching](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Projections.LastChangedList)
+### [Caching](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Projections.LastChangedList)
 
 Populates a Redis cache with JSON and XML representations of each address to allow for faster detail retrieval.
 
-# [Building](https://github.com/Informatievlaanderen/building-registry) - [1.13.9](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.13.9)
+## [Building](https://github.com/Informatievlaanderen/building-registry) - [1.13.9](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.13.9)
 
-## [Import](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.CrabImport)
+### [Import](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.CrabImport)
 
 Allows for importing CRAB items into BuildingRegistry.
 
 * `POST import-api/v1/crabimport`
 
-## [Extract](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.Extract)
+### [Extract](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.Extract)
 
 Provides a `.zip` file containing an extract of all buildings and building units in `.dbf`, `.shp` and `.shx` format.
 
 * `GET extract-api/v1/extract`
 
-## [Legacy](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.Legacy)
 
 Provides a list of all buildings, a list of all building units, detail info of each building, detail info of each building unit and a way to keep synchronized with building and building unit changes.
 
@@ -234,25 +236,25 @@ Provides a list of all buildings, a list of all building units, detail info of e
 * `GET legacy-api/v1/gebouweenheden/{persistentLocalId}`
 * `GET legacy-api/v1/gebouwen/sync`
 
-## [Caching](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Projections.LastChangedList)
+### [Caching](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Projections.LastChangedList)
 
 Populates a Redis cache with JSON and XML representations of each building and building unit to allow for faster detail retrieval.
 
-# [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [2.2.3](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v2.2.3)
+## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [2.2.3](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v2.2.3)
 
-## [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
+### [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
 
 Allows for importing CRAB items into ParcelRegistry.
 
 * `POST import-api/v1/crabimport`
 
-## [Extract](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.Extract)
+### [Extract](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.Extract)
 
 Provides a `.zip` file containing an extract of all parcels in `.dbf` format.
 
 * `GET extract-api/v1/extract`
 
-## [Legacy](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.Legacy)
 
 Provides a list of all parcels, detail info of each parcel and a way to keep synchronized with parcel changes.
 
@@ -260,13 +262,13 @@ Provides a list of all parcels, detail info of each parcel and a way to keep syn
 * `GET legacy-api/v1/percelen/{capaKey}`
 * `GET legacy-api/v1/percelen/sync`
 
-## [Caching](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Projections.LastChangedList)
+### [Caching](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Projections.LastChangedList)
 
 Populates a Redis cache with JSON and XML representations of each parcel to allow for faster detail retrieval.
 
-# [PublicService](https://github.com/Informatievlaanderen/publicservice-registry) - [1.12.1](https://github.com/Informatievlaanderen/publicservice-registry/releases/tag/v1.12.1)
+## [PublicService](https://github.com/Informatievlaanderen/publicservice-registry) - [1.12.1](https://github.com/Informatievlaanderen/publicservice-registry/releases/tag/v1.12.1)
 
-## [Backoffice Api](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.Api.Backoffice)
+### [Backoffice Api](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.Api.Backoffice)
 
 Provides various services related to the administration of public services.
 
@@ -293,14 +295,14 @@ Provides various services related to the administration of public services.
 * `PUT api/v1/dienstverleningen/{id}`
 * `DELETE api/v1/dienstverleningen/{id}`
 
-## [Orafin Upload](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.OrafinUpload)
+### [Orafin Upload](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.OrafinUpload)
 
 Pushes a list of all public services to Orafin.
 
-## [Caching](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.Projections.LastChangedList)
+### [Caching](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.Projections.LastChangedList)
 
 Populates a Redis cache with JSON and XML representations of each public service to allow for faster detail retrieval.
 
-## [Backoffice UI](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.UI)
+### [Backoffice UI](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.UI)
 
 Provides a UI to talk to the Backoffice Api in order to facilitate administration of public services.
