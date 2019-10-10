@@ -2,20 +2,20 @@
 
 ## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.12.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.12.1)
 
-> https://basisregisters.vlaanderen/
+> https://basisregisters.vlaanderen.be/
 
 Provides the entry point to the wonderful world of the Base Registries.
 
 ## [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.38.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.38.0)
 
-> https://docs.basisregisters.vlaanderen/<br/>
-> https://api.basisregisters.vlaanderen/
+> https://docs.basisregisters.vlaanderen.be/<br/>
+> https://api.basisregisters.vlaanderen.be/
 
 Provides a common API accross all registries.
 
 ### [Municipality](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Municipality)
 
-> https://api.basisregisters.vlaanderen/v1/gemeenten/
+> https://api.basisregisters.vlaanderen.be/v1/gemeenten/
 
 * `GET api/v1/gemeenten`
 * `GET api/v1/gemeenten.{format}` (either `.xml` or `.json`)
@@ -26,7 +26,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 ### [PostalCode](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PostalCode)
 
-> https://api.basisregisters.vlaanderen/v1/postinfo/
+> https://api.basisregisters.vlaanderen.be/v1/postinfo/
 
 * `GET api/v1/postinfo`
 * `GET api/v1/postinfo.{format}` (either `.xml` or `.json`)
@@ -37,7 +37,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 ### [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/StreetName)
 
-> https://api.basisregisters.vlaanderen/v1/straatnamen/
+> https://api.basisregisters.vlaanderen.be/v1/straatnamen/
 
 * `GET api/v1/straatnamen`
 * `GET api/v1/straatnamen.{format}` (either `.xml` or `.json`)
@@ -48,7 +48,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 ### [Address](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Address)
 
-> https://api.basisregisters.vlaanderen/v1/adressen/
+> https://api.basisregisters.vlaanderen.be/v1/adressen/
 
 * `GET api/v1/adresmatch`
 * `GET api/v1/adresmatch.{format}` (either `.xml` or `.json`)
@@ -74,7 +74,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 ### [PublicService](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PublicService)
 
-> https://api.basisregisters.vlaanderen/v1/dienstverleningen/
+> https://api.basisregisters.vlaanderen.be/v1/dienstverleningen/
 
 * `GET api/v1/dienstverleningen`
 * `GET api/v1/dienstverleningen.{format}` (either `.xml` or `.json`)
