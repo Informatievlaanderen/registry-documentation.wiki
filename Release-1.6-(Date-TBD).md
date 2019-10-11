@@ -1,12 +1,12 @@
 # Release 1.6 (Date TBD)
 
-## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.12.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.12.1)
+## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.13.0](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.13.0)
 
 > https://basisregisters.vlaanderen.be/
 
 Provides the entry point to the wonderful world of the Base Registries.
 
-## [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.38.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.38.0)
+## [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.38.1](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.38.1)
 
 > https://docs.basisregisters.vlaanderen.be/<br/>
 > https://api.basisregisters.vlaanderen.be/
