@@ -1,6 +1,6 @@
 # Release 1.6 (Date TBD)
 
-## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.13.0](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.13.0)
+## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.13.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.13.1)
 
 > https://basisregisters.vlaanderen.be/
 
@@ -181,7 +181,7 @@ Provides a list of all street names, detail info of each street name, a way to k
 
 Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
-## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.16.6](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.16.6)
+## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.16.7](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.16.7)
 
 ### [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
