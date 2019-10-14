@@ -1,6 +1,6 @@
 # Release 1.6 (Date TBD)
 
-## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.13.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.13.1)
+## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.13.2](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.13.2)
 
 > https://basisregisters.vlaanderen.be/
 
