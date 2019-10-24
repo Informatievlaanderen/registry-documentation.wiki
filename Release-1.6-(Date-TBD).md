@@ -6,7 +6,7 @@
 
 Provides the entry point to the wonderful world of the Base Registries.
 
-## [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.38.1](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.38.1)
+## [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.38.11](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.38.11)
 
 > https://docs.basisregisters.vlaanderen.be/<br/>
 > https://api.basisregisters.vlaanderen.be/
@@ -100,7 +100,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 * Combine all Extract functionality into one, stored on S3.
 
-## [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.15.2](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.15.2)
+## [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.15.3](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.15.3)
 
 ### [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
 
@@ -127,7 +127,7 @@ Provides a list of all municipalities, detail info of each municipality, a way t
 
 Populates a Redis cache with JSON and XML representations of each municipality to allow for faster detail retrieval.
 
-## [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.14.1](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.14.1)
+## [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.14.2](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.14.2)
 
 ### [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
@@ -154,7 +154,7 @@ Provides a list of all postal codes, detail info of each postal code and a way t
 
 Populates a Redis cache with JSON and XML representations of each postal code to allow for faster detail retrieval.
 
-## [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.17.3](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.17.3)
+## [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.17.4](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.17.4)
 
 ### [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
@@ -181,7 +181,7 @@ Provides a list of all street names, detail info of each street name, a way to k
 
 Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
-## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.16.7](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.16.7)
+## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.16.11](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.16.11)
 
 ### [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
