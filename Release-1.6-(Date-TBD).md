@@ -240,7 +240,7 @@ Provides a list of all buildings, a list of all building units, detail info of e
 
 Populates a Redis cache with JSON and XML representations of each building and building unit to allow for faster detail retrieval.
 
-## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [2.2.6](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v2.2.6)
+## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [2.3.0](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v2.3.0)
 
 ### [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
 
@@ -307,7 +307,7 @@ Populates a Redis cache with JSON and XML representations of each public service
 
 Provides a UI to talk to the Backoffice Api in order to facilitate administration of public services.
 
-## [Organisation](https://github.com/Informatievlaanderen/organisation-registry) - [1.0.4](https://github.com/Informatievlaanderen/organisation-registry/releases/tag/v1.0.4)
+## [Organisation](https://github.com/Informatievlaanderen/organisation-registry) - [1.0.5](https://github.com/Informatievlaanderen/organisation-registry/releases/tag/v1.0.5)
 
 ### [Api](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.Api)
 
