@@ -1,12 +1,12 @@
 # Release 1.6 (Date TBD)
 
-## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.14.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.14.1)
+## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.14.2](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.14.2)
 
 > https://basisregisters.vlaanderen.be/
 
 Provides the entry point to the wonderful world of the Base Registries.
 
-## [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.40.0](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.40.0)
+## [Public Api](https://github.com/Informatievlaanderen/public-api) - [2.40.3](https://github.com/Informatievlaanderen/public-api/releases/tag/v2.40.3)
 
 > https://docs.basisregisters.vlaanderen.be/<br/>
 > https://api.basisregisters.vlaanderen.be/
@@ -100,7 +100,7 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 * Combine all Extract functionality into one, stored on S3.
 
-## [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.15.7](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.15.7)
+## [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [2.15.8](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v2.15.8)
 
 ### [Import](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.CrabImport)
 
@@ -127,7 +127,7 @@ Provides a list of all municipalities, detail info of each municipality, a way t
 
 Populates a Redis cache with JSON and XML representations of each municipality to allow for faster detail retrieval.
 
-## [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.14.6](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.14.6)
+## [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [1.14.7](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v1.14.7)
 
 ### [Import](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.CrabImport)
 
@@ -154,7 +154,7 @@ Provides a list of all postal codes, detail info of each postal code and a way t
 
 Populates a Redis cache with JSON and XML representations of each postal code to allow for faster detail retrieval.
 
-## [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.19.4](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.19.4)
+## [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [1.19.5](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v1.19.5)
 
 ### [Import](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.CrabImport)
 
@@ -181,7 +181,7 @@ Provides a list of all street names, detail info of each street name, a way to k
 
 Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
-## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.17.1](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.17.1)
+## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.17.4](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.17.4)
 
 ### [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
@@ -212,7 +212,7 @@ Provides a list of all addresses, detail info of each address, a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each address to allow for faster detail retrieval.
 
-## [Building](https://github.com/Informatievlaanderen/building-registry) - [1.14.0](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.14.0)
+## [Building](https://github.com/Informatievlaanderen/building-registry) - [1.14.1](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.14.1)
 
 ### [Import](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.CrabImport)
 
@@ -240,7 +240,7 @@ Provides a list of all buildings, a list of all building units, detail info of e
 
 Populates a Redis cache with JSON and XML representations of each building and building unit to allow for faster detail retrieval.
 
-## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [2.2.5](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v2.2.5)
+## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [2.2.6](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v2.2.6)
 
 ### [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
 
@@ -306,3 +306,33 @@ Populates a Redis cache with JSON and XML representations of each public service
 ### [Backoffice UI](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.UI)
 
 Provides a UI to talk to the Backoffice Api in order to facilitate administration of public services.
+
+## [Organisation](https://github.com/Informatievlaanderen/organisation-registry) - [1.0.4](https://github.com/Informatievlaanderen/organisation-registry/releases/tag/v1.0.4)
+
+### [Api](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.Api)
+
+TODO: Add info
+
+### [Delegations Projections](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.Projections.Delegations)
+
+TODO: Add info
+
+### [Reporting Projections](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.Projections.Reporting)
+
+TODO: Add info
+
+### [Elasticsearch Projections](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.ElasticSearch.Projections)
+
+TODO: Add info
+
+### [UI](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.UI)
+
+TODO: Add info
+
+### [Agentschap Zorg en Gezondheid FTP Dump](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.AgentschapZorgEnGezondheid.FtpDump)
+
+TODO: Add info
+
+### [Vlaanderen.be Notifier](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.VlaanderenBeNotifier)
+
+TODO: Add info
