@@ -266,7 +266,7 @@ Provides a list of all parcels, detail info of each parcel and a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each parcel to allow for faster detail retrieval.
 
-## [PublicService](https://github.com/Informatievlaanderen/publicservice-registry) - [1.12.1](https://github.com/Informatievlaanderen/publicservice-registry/releases/tag/v1.12.1)
+## [PublicService](https://github.com/Informatievlaanderen/publicservice-registry) - [1.12.2](https://github.com/Informatievlaanderen/publicservice-registry/releases/tag/v1.12.2)
 
 ### [Backoffice Api](https://github.com/Informatievlaanderen/publicservice-registry/tree/master/src/PublicServiceRegistry.Api.Backoffice)
 
