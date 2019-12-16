@@ -181,11 +181,7 @@ Provides a list of all street names, detail info of each street name, a way to k
 
 Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
-<<<<<<< HEAD
-## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.17.5](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.17.5)
-=======
 ## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.18.2](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.18.2)
->>>>>>> chore: update versions
 
 ### [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
@@ -216,11 +212,7 @@ Provides a list of all addresses, detail info of each address, a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each address to allow for faster detail retrieval.
 
-<<<<<<< HEAD
-## [Building](https://github.com/Informatievlaanderen/building-registry) - [1.14.2](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.14.2)
-=======
 ## [Building](https://github.com/Informatievlaanderen/building-registry) - [1.14.9](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.14.9)
->>>>>>> chore: update versions
 
 ### [Import](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.CrabImport)
 
@@ -248,11 +240,7 @@ Provides a list of all buildings, a list of all building units, detail info of e
 
 Populates a Redis cache with JSON and XML representations of each building and building unit to allow for faster detail retrieval.
 
-<<<<<<< HEAD
-## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [2.3.1](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v2.3.1)
-=======
 ## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [2.3.3](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v2.3.3)
->>>>>>> chore: update versions
 
 ### [Import](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.CrabImport)
 
