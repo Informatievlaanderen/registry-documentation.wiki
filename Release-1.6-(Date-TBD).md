@@ -181,7 +181,7 @@ Provides a list of all street names, detail info of each street name, a way to k
 
 Populates a Redis cache with JSON and XML representations of each street name to allow for faster detail retrieval.
 
-## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.18.2](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.18.2)
+## [Address](https://github.com/Informatievlaanderen/address-registry) - [1.18.5](https://github.com/Informatievlaanderen/address-registry/releases/tag/v1.18.5)
 
 ### [Import](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.CrabImport)
 
@@ -212,7 +212,7 @@ Provides a list of all addresses, detail info of each address, a way to keep syn
 
 Populates a Redis cache with JSON and XML representations of each address to allow for faster detail retrieval.
 
-## [Building](https://github.com/Informatievlaanderen/building-registry) - [1.14.9](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.14.9)
+## [Building](https://github.com/Informatievlaanderen/building-registry) - [1.14.14](https://github.com/Informatievlaanderen/building-registry/releases/tag/v1.14.14)
 
 ### [Import](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.CrabImport)
 
@@ -307,7 +307,7 @@ Populates a Redis cache with JSON and XML representations of each public service
 
 Provides a UI to talk to the Backoffice Api in order to facilitate administration of public services.
 
-## [Organisation](https://github.com/Informatievlaanderen/organisation-registry) - [1.6.1](https://github.com/Informatievlaanderen/organisation-registry/releases/tag/v1.6.1)
+## [Organisation](https://github.com/Informatievlaanderen/organisation-registry) - [1.8.2](https://github.com/Informatievlaanderen/organisation-registry/releases/tag/v1.8.2)
 
 ### [Api](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.Api)
 
