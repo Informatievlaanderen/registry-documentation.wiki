@@ -83,6 +83,28 @@ Detail XML and JSON requests are cached for faster retrieval.
 
 Detail XML and JSON requests are cached for faster retrieval.
 
+### [Organisation](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Organisation)
+
+> https://api.basisregisters.vlaanderen.be/v1/organisaties/
+
+* `GET api/v1/organisaties`
+* `GET api/v1/organisaties.{format}` (either `.xml` or `.json`)
+* `GET api/v1/organisaties/{ovoCode}`
+* `GET api/v1/organisaties/{ovoCode}.{format}` (either `.xml` or `.json`)
+
+Detail XML and JSON requests are cached for faster retrieval.
+
+### [Body](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Body)
+
+> https://api.basisregisters.vlaanderen.be/v1/organen/
+
+* `GET api/v1/organen`
+* `GET api/v1/organen.{format}` (either `.xml` or `.json`)
+* `GET api/v1/organen/{orgCode}`
+* `GET api/v1/organen/{orgCode}.{format}` (either `.xml` or `.json`)
+
+Detail XML and JSON requests are cached for faster retrieval.
+
 ### [Sync](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Feeds)
 
 * `GET api/v1/feeds/gemeenten`
@@ -311,28 +333,18 @@ Provides a UI to talk to the Backoffice Api in order to facilitate administratio
 
 ### [Api](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.Api)
 
-TODO: Add info
+Provides various services related to the administration of organisations and bodies.
 
-### [Delegations Projections](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.Projections.Delegations)
-
-TODO: Add info
-
-### [Reporting Projections](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.Projections.Reporting)
-
-TODO: Add info
-
-### [Elasticsearch Projections](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.ElasticSearch.Projections)
-
-TODO: Add info
+TODO: Add all endpoints
 
 ### [UI](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.UI)
 
-TODO: Add info
+Provides a UI to talk to the Api in order to facilitate administration of organisations and bodies.
 
 ### [Agentschap Zorg en Gezondheid FTP Dump](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.AgentschapZorgEnGezondheid.FtpDump)
 
-TODO: Add info
+Pushes a list of all organisations to Agentschap Zorg en Gezondheid.
 
 ### [Vlaanderen.be Notifier](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.VlaanderenBeNotifier)
 
-TODO: Add info
+Email changes to organisations and bodies to Vlaanderen.be receivers.
