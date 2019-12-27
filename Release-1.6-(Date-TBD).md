@@ -335,8 +335,6 @@ Provides a UI to talk to the Backoffice Api in order to facilitate administratio
 
 Provides various services related to the administration of organisations and bodies.
 
-TODO: Add all endpoints
-
 ### [UI](https://github.com/Informatievlaanderen/organisation-registry/tree/master/src/OrganisationRegistry.UI)
 
 Provides a UI to talk to the Api in order to facilitate administration of organisations and bodies.
