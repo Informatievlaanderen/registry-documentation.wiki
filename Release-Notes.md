@@ -1,6 +1,6 @@
 #### Huidige Release
 
-* [Release 1.6 (Date TBD)](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-1.6-(Date-TBD))
+* [Release 1.6 (2020-05-08)](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-1.6-(2020-05-08))
 
 #### Archief
 
