@@ -1,5 +1,9 @@
 # Release 1.6 (2020-05-08)
 
+These release notes document all functionality from a technical point of view.
+
+Business release information can be found at [Gebouwen- en Adressenregister product page](https://overheid.vlaanderen.be/producten-diensten/gebouwen-adressenregister).
+
 ## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.15.4](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.15.4)
 
 > https://basisregisters.vlaanderen.be/
