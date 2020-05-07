@@ -70,6 +70,8 @@ Detail requests are cached for faster retrieval.
 
 ### [Parcel](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Parcel)
 
+> https://api.basisregisters.vlaanderen.be/v1/percelen/
+
 * `GET <api endpoint>/v1/percelen`
 * `GET <api endpoint>/v1/percelen/{capaKey}`
 
