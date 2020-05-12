@@ -10,3 +10,4 @@ Provides the entry point to the wonderful world of the Flanders Base Registries.
 
 * Fix: Correctly redirect urls for `/api` with querystring parameters.
 * Fix: Redirect `OPTIONS` verb as well.
+* Fix: Correctly redirect uppercase urls to `http://`.
