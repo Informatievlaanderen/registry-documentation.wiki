@@ -8,6 +8,7 @@ These release notes document all functionality from a technical point of view.
 
 Provides the entry point to the wonderful world of the Flanders Base Registries.
 
+* Feature: Allow all CORS origins to use the API.
 * Fix: Correctly redirect urls for `/api` with querystring parameters.
 * Fix: Redirect `OPTIONS` verb as well.
 * Fix: Correctly redirect uppercase urls to `https://`.
