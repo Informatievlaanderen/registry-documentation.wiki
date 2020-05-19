@@ -9,6 +9,7 @@ These release notes document all functionality from a technical point of view.
 * Fix: Redirect `OPTIONS` verb as well.
 * Fix: Correctly redirect uppercase urls to `https://`.
 * Fix: Adresmatch on municipality name according to primary language of the municipality.
+* Chore: Upgrade to .NET Core 3.1.4
 
 ## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.16.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.16.1)
 
