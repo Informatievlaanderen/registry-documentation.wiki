@@ -14,18 +14,22 @@ These release notes document all functionality from a technical point of view.
 * Fix: Addressmatch on postalcode without niscode now returns empty result.
 * Chore: Upgrade to .NET Core 3.1.4
 
-## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.16.1](https://github.com/Informatievlaanderen/base-registries/compare/v1.15.4...v1.16.1)
+## Changed components
 
-## [Public Api](https://github.com/Informatievlaanderen/public-api) - [3.6.0](https://github.com/Informatievlaanderen/public-api/compare/v3.4.1...v3.6.0)
+Click the version number to see the code changes for each component.
 
-## [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [3.6.21](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.6.17...v3.6.21)
+* [Site](https://github.com/Informatievlaanderen/base-registries) - [1.16.1](https://github.com/Informatievlaanderen/base-registries/compare/v1.15.4...v1.16.1)
 
-## [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [2.7.5](https://github.com/Informatievlaanderen/postal-registry/compare/v2.7.3...v2.7.5)
+* [Public Api](https://github.com/Informatievlaanderen/public-api) - [3.6.0](https://github.com/Informatievlaanderen/public-api/compare/v3.4.1...v3.6.0)
 
-## [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [2.8.9](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.8.7...v2.8.9)
+* [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [3.6.21](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.6.17...v3.6.21)
 
-## [Address](https://github.com/Informatievlaanderen/address-registry) - [2.14.1](https://github.com/Informatievlaanderen/address-registry/compare/v2.12.11...v2.14.1)
+* [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [2.7.5](https://github.com/Informatievlaanderen/postal-registry/compare/v2.7.3...v2.7.5)
 
-## [Building](https://github.com/Informatievlaanderen/building-registry) - [2.12.1](https://github.com/Informatievlaanderen/building-registry/compare/v2.11.0...v2.12.1)
+* [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [2.8.9](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.8.7...v2.8.9)
 
-## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [3.10.8](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.10.5...v3.10.8)
+* [Address](https://github.com/Informatievlaanderen/address-registry) - [2.14.1](https://github.com/Informatievlaanderen/address-registry/compare/v2.12.11...v2.14.1)
+
+* [Building](https://github.com/Informatievlaanderen/building-registry) - [2.12.1](https://github.com/Informatievlaanderen/building-registry/compare/v2.11.0...v2.12.1)
+
+* [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [3.10.8](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.10.5...v3.10.8)
