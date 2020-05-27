@@ -6,14 +6,19 @@ These release notes document all functionality from a technical point of view.
 
 * Feature: Allow all CORS origins to use the API.
 * Feature: Support [https://wms.basisregisters.vlaanderen.be/gebouwen](https://wms.basisregisters.vlaanderen.be/gebouwen?request=getcapabilities&service=wms&version=1.3.0) as shorthand URL.
-* Fix: Querystring parameters with prefixes show a clear error to prevent users into thinking they are active.
-* Fix: Correctly redirect urls for `/api` with querystring parameters.
-* Fix: Redirect `OPTIONS` verb as well.
-* Fix: Correctly redirect uppercase urls to `https://`.
 * Fix: Addressmatch on municipality name according to primary language of the municipality.
 * Fix: Addressmatch on municipalty with diacritics returns correct result.
 * Fix: Addressmatch on postalcode without niscode now returns empty result.
+* Fix: API documentation properly displays version.
+* Fix: Querystring parameters with prefixes show a clear error to prevent users into thinking their parameters are applied.
+* Fix: Correctly redirect urls for `/api` with querystring parameters.
+* Fix: Correctly redirect uppercase urls for `/api` to `https://`.
+* Fix: Redirect `OPTIONS` verb for `/api` .
 * Chore: Upgrade to .NET Core 3.1.4
+
+## Advice
+
+* Use `https://api.basisregisters.vlaanderen.be/v1/` as the root instead of `http://basisregisters.vlaanderen.be/api/v1/` to be future-proof.
 
 ## Updated Components
 
