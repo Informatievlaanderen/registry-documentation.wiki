@@ -19,7 +19,7 @@ These release notes document all functionality from a technical point of view.
 Click the version number to see the code changes for each component.
 
 | Component | Version |
-| --- | --- |
+| --- | :---: |
 | [Site](https://github.com/Informatievlaanderen/base-registries) | [1.16.1](https://github.com/Informatievlaanderen/base-registries/compare/v1.15.4...v1.16.1) |
 | [Public Api](https://github.com/Informatievlaanderen/public-api) | [3.6.0](https://github.com/Informatievlaanderen/public-api/compare/v3.4.1...v3.6.0) |
 | [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.6.21](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.6.17...v3.6.21) |
