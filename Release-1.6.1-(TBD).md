@@ -18,7 +18,7 @@ These release notes document all functionality from a technical point of view.
 
 ## Advice
 
-* Use `https://api.basisregisters.vlaanderen.be/v1/` as the root instead of `http://basisregisters.vlaanderen.be/api/v1/` to be future-proof.
+* Use `https://api.basisregisters.vlaanderen.be/v1/` as the root instead of `https://basisregisters.vlaanderen.be/api/v1/` to be future-proof.
 
 ## Updated Components
 
