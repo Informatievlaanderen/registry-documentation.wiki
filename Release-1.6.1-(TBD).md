@@ -5,7 +5,7 @@ These release notes document all functionality from a technical point of view.
 ## Changes
 
 * Feature: Allow all CORS origins to use the API.
-* Feature: Support http://wms.basisregisters.vlaanderen.be/gebouwen?request=getcapabilities&service=wms&version=1.3.0 as shorthand URL.
+* Feature: Support [https://wms.basisregisters.vlaanderen.be/gebouwen](https://wms.basisregisters.vlaanderen.be/gebouwen?request=getcapabilities&service=wms&version=1.3.0) as shorthand URL.
 * Fix: Querystring parameters with prefixes show a clear error to prevent users into thinking they are active.
 * Fix: Correctly redirect urls for `/api` with querystring parameters.
 * Fix: Redirect `OPTIONS` verb as well.
