@@ -5,27 +5,27 @@ These release notes document all functionality from a technical point of view.
 ## Changes
 
 * Feature: Allow all CORS origins to use the API.
+* Fix: Querystring parameters with prefixes show a clear error to prevent users into thinking they are active.
 * Fix: Correctly redirect urls for `/api` with querystring parameters.
 * Fix: Redirect `OPTIONS` verb as well.
 * Fix: Correctly redirect uppercase urls to `https://`.
-* Fix: Adresmatch on municipality name according to primary language of the municipality.
+* Fix: Addressmatch on municipality name according to primary language of the municipality.
+* Fix: Addressmatch on municipalty with diacritics returns correct result.
+* Fix: Addressmatch on postalcode without niscode now returns empty result.
 * Chore: Upgrade to .NET Core 3.1.4
 
-## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.16.1](https://github.com/Informatievlaanderen/base-registries/releases/tag/v1.16.1)
+## [Site](https://github.com/Informatievlaanderen/base-registries) - [1.16.1](https://github.com/Informatievlaanderen/base-registries/compare/v1.15.4...v1.16.1)
 
-> https://basisregisters.vlaanderen.be/
+## [Public Api](https://github.com/Informatievlaanderen/public-api) - [3.6.0](https://github.com/Informatievlaanderen/public-api/compare/v3.4.1...v3.6.0)
 
-Provides the entry point to the wonderful world of the Flanders Base Registries.
+## [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [3.6.21](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.6.17...v3.6.21)
 
-## [Public Api](https://github.com/Informatievlaanderen/public-api) - [3.5.1](https://github.com/Informatievlaanderen/public-api/releases/tag/v3.5.1)
+## [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [2.7.5](https://github.com/Informatievlaanderen/postal-registry/compare/v2.7.3...v2.7.5)
 
-> https://docs.basisregisters.vlaanderen.be/<br/>
-> https://api.basisregisters.vlaanderen.be/
+## [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [2.8.9](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.8.7...v2.8.9)
 
-Provides a common API accross all registries.
+## [Address](https://github.com/Informatievlaanderen/address-registry) - [2.14.1](https://github.com/Informatievlaanderen/address-registry/compare/v2.12.11...v2.14.1)
 
-## [Address](https://github.com/Informatievlaanderen/address-registry) - [2.12.12](https://github.com/Informatievlaanderen/address-registry/releases/tag/v2.12.12)
+## [Building](https://github.com/Informatievlaanderen/building-registry) - [2.12.1](https://github.com/Informatievlaanderen/building-registry/compare/v2.11.0...v2.12.1)
 
-### [Legacy](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Legacy)
-
-Provides a list of all addresses, detail info of each address, a BOSA integration point for addresses, a way to match addresses to an address identifier, a list of all crab sub-addresses and a list of all crab house numbers.
+## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [3.10.8](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.10.5...v3.10.8)
