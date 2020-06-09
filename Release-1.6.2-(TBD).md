@@ -9,16 +9,18 @@ These release notes document all functionality from a technical point of view.
 * Fix: Addressmatch on municipality name according to primary language of the municipality.
 * Fix: Addressmatch on municipalty with diacritics returns correct result.
 * Fix: Addressmatch on postalcode without niscode now returns empty result.
-* Fix: API documentation properly displays version.
-* Fix: Querystring parameters with prefixes show a clear error to prevent users into thinking their parameters are applied.
-* Fix: Correctly redirect urls for `/api` with querystring parameters.
-* Fix: Correctly redirect uppercase urls for `/api` to `https://`.
-* Fix: Redirect `OPTIONS` verb for `/api` .
+* Fix: Query parameters with prefixes (`xxxxx.`) show a clear error to prevent users into thinking their parameters are applied.
+* Fix: Redirect urls for `/api` with querystring parameters.
+* Fix: Redirect uppercase urls for `/api` to `https://`.
+* Fix: Redirect `OPTIONS` HTTP verb for `/api`.
+* Fix: API documentation properly displays business version.
 * Chore: Upgrade to .NET Core 3.1.4
+* Chore: Move to GitHub Actions.
 
 ## Advice
 
 * Use `https://api.basisregisters.vlaanderen.be/v1/` as the root instead of `https://basisregisters.vlaanderen.be/api/v1/` to be future-proof.
+* Supported query parameters can be found at [docs.basisregisters.vlaanderen.be](https://docs.basisregisters.vlaanderen.be/), previously unsupported query parameters containing a `.` in them now throw an error to clearly define they have not been applied.
 
 ## Updated Components
 
