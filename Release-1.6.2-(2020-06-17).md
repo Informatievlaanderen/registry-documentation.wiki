@@ -1,4 +1,4 @@
-# Release 1.6.2 (TBD)
+# Release 1.6.2 (2020-06-17)
 
 These release notes document all functionality from a technical point of view.
 
@@ -33,6 +33,6 @@ Click the version number to see the code changes for each component.
 | [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.6.23](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.6.17...v3.6.23) |
 | [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.7.7](https://github.com/Informatievlaanderen/postal-registry/compare/v2.7.3...v2.7.7) |
 | [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.8.11](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.8.7...v2.8.11) |
-| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.15.0](https://github.com/Informatievlaanderen/address-registry/compare/v2.12.11...v2.15.0) |
-| [Building](https://github.com/Informatievlaanderen/building-registry) | [2.14.2](https://github.com/Informatievlaanderen/building-registry/compare/v2.14.2...v2.14.2) |
+| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.15.2](https://github.com/Informatievlaanderen/address-registry/compare/v2.12.11...v2.15.2) |
+| [Building](https://github.com/Informatievlaanderen/building-registry) | [2.14.4](https://github.com/Informatievlaanderen/building-registry/compare/v2.14.2...v2.14.4) |
 | [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.10.10](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.10.5...v3.10.10) |
