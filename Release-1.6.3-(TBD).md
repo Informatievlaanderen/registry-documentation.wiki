@@ -19,6 +19,6 @@ Click the version number to see the code changes for each component.
 
 | Component | Version |
 | --- | --- |
-| [Public Api](https://github.com/Informatievlaanderen/public-api) | [3.8.0](https://github.com/Informatievlaanderen/public-api/compare/v3.7.5...v3.8.0) |
+| [Public Api](https://github.com/Informatievlaanderen/public-api) | [3.9.0](https://github.com/Informatievlaanderen/public-api/compare/v3.7.5...v3.9.0) |
 | [Address](https://github.com/Informatievlaanderen/address-registry) | [2.15.3](https://github.com/Informatievlaanderen/address-registry/compare/v2.15.2...v2.15.3) |
 | [Building](https://github.com/Informatievlaanderen/building-registry) | [2.16.1](https://github.com/Informatievlaanderen/building-registry/compare/v2.14.4...v2.16.1) |
