@@ -7,6 +7,8 @@ These release notes document all functionality from a technical point of view.
 * Feature: Add `/v1/gebouwen/{objectId}/referenties` endpoint.
 * Feature: Add `/v1/crabgebouwen` endpoint.
 * Fix: Optimise address list queries to increase performance.
+* Chore: Rename `master` branches to `main`.
+* Chore: Upgrade to .NET Core 3.1.5
 
 ## Advice
 
