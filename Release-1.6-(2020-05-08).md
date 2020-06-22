@@ -17,7 +17,7 @@ Provides the entry point to the wonderful world of the Flanders Base Registries.
 
 Provides a common API accross all registries.
 
-### [Municipality](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Municipality)
+### [Municipality](https://github.com/Informatievlaanderen/public-api/tree/main/src/Public.Api/Municipality)
 
 > https://api.basisregisters.vlaanderen.be/v1/gemeenten/
 
@@ -26,7 +26,7 @@ Provides a common API accross all registries.
 
 Detail requests are cached for faster retrieval.
 
-### [PostalCode](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/PostalCode)
+### [PostalCode](https://github.com/Informatievlaanderen/public-api/tree/main/src/Public.Api/PostalCode)
 
 > https://api.basisregisters.vlaanderen.be/v1/postinfo/
 
@@ -35,7 +35,7 @@ Detail requests are cached for faster retrieval.
 
 Detail requests are cached for faster retrieval.
 
-### [StreetName](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/StreetName)
+### [StreetName](https://github.com/Informatievlaanderen/public-api/tree/main/src/Public.Api/StreetName)
 
 > https://api.basisregisters.vlaanderen.be/v1/straatnamen/
 
@@ -44,7 +44,7 @@ Detail requests are cached for faster retrieval.
 
 Detail requests are cached for faster retrieval.
 
-### [Address](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Address)
+### [Address](https://github.com/Informatievlaanderen/public-api/tree/main/src/Public.Api/Address)
 
 > https://api.basisregisters.vlaanderen.be/v1/adressen/
 
@@ -54,7 +54,7 @@ Detail requests are cached for faster retrieval.
 
 Detail requests are cached for faster retrieval.
 
-### [Building](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Building)
+### [Building](https://github.com/Informatievlaanderen/public-api/tree/main/src/Public.Api/Building)
 
 > https://api.basisregisters.vlaanderen.be/v1/gebouwen/
 
@@ -63,7 +63,7 @@ Detail requests are cached for faster retrieval.
 
 Detail requests are cached for faster retrieval.
 
-### [BuildingUnit](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/BuildingUnit)
+### [BuildingUnit](https://github.com/Informatievlaanderen/public-api/tree/main/src/Public.Api/BuildingUnit)
 
 > https://api.basisregisters.vlaanderen.be/v1/gebouweenheden/
 
@@ -72,7 +72,7 @@ Detail requests are cached for faster retrieval.
 
 Detail requests are cached for faster retrieval.
 
-### [Parcel](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/Parcel)
+### [Parcel](https://github.com/Informatievlaanderen/public-api/tree/main/src/Public.Api/Parcel)
 
 > https://api.basisregisters.vlaanderen.be/v1/percelen/
 
@@ -81,7 +81,7 @@ Detail requests are cached for faster retrieval.
 
 Detail requests are cached for faster retrieval.
 
-### [CrabHouseNumber](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/CrabHouseNumber)
+### [CrabHouseNumber](https://github.com/Informatievlaanderen/public-api/tree/main/src/Public.Api/CrabHouseNumber)
 
 > https://api.basisregisters.vlaanderen.be/v1/crabhuisnummers
 
@@ -89,7 +89,7 @@ Detail requests are cached for faster retrieval.
 
 Detail requests are cached for faster retrieval.
 
-### [CrabSubaddress](https://github.com/Informatievlaanderen/public-api/tree/master/src/Public.Api/CrabSubaddress)
+### [CrabSubaddress](https://github.com/Informatievlaanderen/public-api/tree/main/src/Public.Api/CrabSubaddress)
 
 > https://api.basisregisters.vlaanderen.be/v1/crabsubadressen/
 
@@ -99,7 +99,7 @@ Detail requests are cached for faster retrieval.
 
 ## [Municipality](https://github.com/Informatievlaanderen/municipality-registry) - [3.6.17](https://github.com/Informatievlaanderen/municipality-registry/releases/tag/v3.6.17)
 
-### [Legacy](https://github.com/Informatievlaanderen/municipality-registry/tree/master/src/MunicipalityRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/municipality-registry/tree/main/src/MunicipalityRegistry.Api.Legacy)
 
 Provides a list of all municipalities, detail info of each municipality and a BOSA integration point for municipalities.
 
@@ -109,7 +109,7 @@ Provides a list of all municipalities, detail info of each municipality and a BO
 
 ## [PostalCode](https://github.com/Informatievlaanderen/postal-registry) - [2.7.3](https://github.com/Informatievlaanderen/postal-registry/releases/tag/v2.7.3)
 
-### [Legacy](https://github.com/Informatievlaanderen/postal-registry/tree/master/src/PostalRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/postal-registry/tree/main/src/PostalRegistry.Api.Legacy)
 
 Provides a list of all postal codes and detail info of each postal code.
 
@@ -118,7 +118,7 @@ Provides a list of all postal codes and detail info of each postal code.
 
 ## [StreetName](https://github.com/Informatievlaanderen/streetname-registry) - [2.8.7](https://github.com/Informatievlaanderen/streetname-registry/releases/tag/v2.8.7)
 
-### [Legacy](https://github.com/Informatievlaanderen/streetname-registry/tree/master/src/StreetNameRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/streetname-registry/tree/main/src/StreetNameRegistry.Api.Legacy)
 
 Provides a list of all street names, detail info of each street name and a BOSA integration point for street names.
 
@@ -128,7 +128,7 @@ Provides a list of all street names, detail info of each street name and a BOSA 
 
 ## [Address](https://github.com/Informatievlaanderen/address-registry) - [2.12.11](https://github.com/Informatievlaanderen/address-registry/releases/tag/v2.12.11)
 
-### [Legacy](https://github.com/Informatievlaanderen/address-registry/tree/master/src/AddressRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/address-registry/tree/main/src/AddressRegistry.Api.Legacy)
 
 Provides a list of all addresses, detail info of each address, a BOSA integration point for addresses, a way to match addresses to an address identifier, a list of all crab sub-addresses and a list of all crab house numbers.
 
@@ -142,7 +142,7 @@ Provides a list of all addresses, detail info of each address, a BOSA integratio
 
 ## [Building](https://github.com/Informatievlaanderen/building-registry) - [2.11.0](https://github.com/Informatievlaanderen/building-registry/releases/tag/v2.11.0)
 
-### [Legacy](https://github.com/Informatievlaanderen/building-registry/tree/master/src/BuildingRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/building-registry/tree/main/src/BuildingRegistry.Api.Legacy)
 
 Provides a list of all buildings, a list of all building units, detail info of each building and detail info of each building unit.
 
@@ -153,7 +153,7 @@ Provides a list of all buildings, a list of all building units, detail info of e
 
 ## [Parcel](https://github.com/Informatievlaanderen/parcel-registry) - [3.10.5](https://github.com/Informatievlaanderen/parcel-registry/releases/tag/v3.10.5)
 
-### [Legacy](https://github.com/Informatievlaanderen/parcel-registry/tree/master/src/ParcelRegistry.Api.Legacy)
+### [Legacy](https://github.com/Informatievlaanderen/parcel-registry/tree/main/src/ParcelRegistry.Api.Legacy)
 
 Provides a list of all parcels and detail info of each parcel.
 
