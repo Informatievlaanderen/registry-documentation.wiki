@@ -4,6 +4,17 @@ These release notes document all functionality from a technical point of view.
 
 ## Changes
 
+* Fix: Clarify some API documentation.
+* Fix: AddressMatch will now correctly return results for housenumbers ending in `E`.
+* Fix: AddressMatch will now correctly interpret housenumber ranges. (e.g.: `10-20` will also match numbers in between)
+* Fix: AddressMatch will now also match `10` when you search for `10A`, with a lower score.
+* Fix: AddressMatch will now also match `10A` when you search for `10`, with a lower score.
+* Fix: AddressMatch will now also match addresses without a boxnumber when there is no exact match, with a lower score.
+* Fix: AddressMatch will now give a validation error when you try to match a NisCode longer than 5.
+* Fix: AddressMatch will now give a validation error when you try to match a PostalCode longer than 4.
+* Fix: AddressMatch will now give a validation error when you try to match a BoxNumber longer than 40.
+* Fix: AddressMatch will not give a warning anymore for merged municipalties. (e.g.: `Aalter` and NisCode `44084`)
+
 ## Advice
 
 * Use `https://api.basisregisters.vlaanderen.be/v1/` as the root instead of `https://basisregisters.vlaanderen.be/api/v1/` to be future-proof.
@@ -15,3 +26,9 @@ Click the version number to see the code changes for each component.
 
 | Component | Version |
 | --- | --- |
+| [Public Api](https://github.com/Informatievlaanderen/public-api) | [3.10.8](https://github.com/Informatievlaanderen/public-api/compare/v3.10.6...v3.10.8) |
+| [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.6.27](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.6.26...v3.6.27) |
+| [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.7.11](https://github.com/Informatievlaanderen/postal-registry/compare/v2.7.10...v2.7.11) |
+| [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.8.15](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.8.14...v2.8.15) |
+| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.15.10](https://github.com/Informatievlaanderen/address-registry/compare/v2.15.7...v2.15.10) |
+| [Building](https://github.com/Informatievlaanderen/building-registry) | [2.16.12](https://github.com/Informatievlaanderen/building-registry/compare/v2.16.10...v2.16.12) |
