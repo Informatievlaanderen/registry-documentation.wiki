@@ -4,6 +4,7 @@ These release notes document all functionality from a technical point of view.
 
 ## Changes
 
+* Feat: Add listing of GitHub repositories on the website.
 * Fix: Clarify some API documentation.
 * Fix: AddressMatch will now correctly return results for housenumbers ending in `E`.
 * Fix: AddressMatch will now correctly interpret housenumber ranges. (e.g.: `10-20` will also match numbers in between)
@@ -26,6 +27,7 @@ Click the version number to see the code changes for each component.
 
 | Component | Version |
 | --- | --- |
+| [Site](https://github.com/Informatievlaanderen/base-registries) | [1.18.0](https://github.com/Informatievlaanderen/base-registries/compare/v1.17.4...v1.18.0) |
 | [Public Api](https://github.com/Informatievlaanderen/public-api) | [3.10.8](https://github.com/Informatievlaanderen/public-api/compare/v3.10.6...v3.10.8) |
 | [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.6.27](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.6.26...v3.6.27) |
 | [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.7.11](https://github.com/Informatievlaanderen/postal-registry/compare/v2.7.10...v2.7.11) |
