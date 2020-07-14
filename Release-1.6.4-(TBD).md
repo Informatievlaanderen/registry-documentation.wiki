@@ -35,10 +35,10 @@ Click the version number to see the code changes for each component.
 | Component | Version |
 | --- | --- |
 | [Site](https://github.com/Informatievlaanderen/base-registries) | [1.18.0](https://github.com/Informatievlaanderen/base-registries/compare/v1.17.4...v1.18.0) |
-| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.0.3](https://github.com/Informatievlaanderen/public-api/compare/v3.10.6...v4.0.3) |
-| [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.7.4](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.6.26...v3.7.4) |
-| [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.8.5](https://github.com/Informatievlaanderen/postal-registry/compare/v2.7.10...v2.8.5) |
-| [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.9.5](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.8.14...v2.9.5) |
-| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.16.14](https://github.com/Informatievlaanderen/address-registry/compare/v2.15.7...v2.16.14) |
-| [Building](https://github.com/Informatievlaanderen/building-registry) | [2.17.3](https://github.com/Informatievlaanderen/building-registry/compare/v2.16.10...v2.17.3) |
-| [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.10.19](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.10.13...v3.10.19) |
+| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.0.4](https://github.com/Informatievlaanderen/public-api/compare/v3.10.6...v4.0.4) |
+| [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.8.0](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.6.26...v3.8.0) |
+| [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.9.0](https://github.com/Informatievlaanderen/postal-registry/compare/v2.7.10...v2.9.0) |
+| [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.10.0](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.8.14...v2.10.0) |
+| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.17.0](https://github.com/Informatievlaanderen/address-registry/compare/v2.15.7...v2.17.0) |
+| [Building](https://github.com/Informatievlaanderen/building-registry) | [2.18.9](https://github.com/Informatievlaanderen/building-registry/compare/v2.16.10...v2.18.9) |
+| [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.11.0](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.10.13...v3.11.0) |
