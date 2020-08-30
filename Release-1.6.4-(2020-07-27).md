@@ -1,4 +1,4 @@
-# Release 1.6.4 (TBD)
+# Release 1.6.4 (2020-07-27)
 
 These release notes document all functionality from a technical point of view.
 
