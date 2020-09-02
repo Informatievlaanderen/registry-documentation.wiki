@@ -5,9 +5,6 @@ These release notes document all functionality from a technical point of view.
 ## Changes
 
 * Feat: Provide generated C# API client at https://docs.basisregisters.vlaanderen.be/clients/csharp/v1
-* Feat: Provide generated jQuery API client at https://docs.basisregisters.vlaanderen.be/clients/jquery/v1
-* Feat: Provide generated Angular API client at https://docs.basisregisters.vlaanderen.be/clients/angular/v1
-* Feat: Provide generated AngularJS API client at https://docs.basisregisters.vlaanderen.be/clients/angularjs/v1
 
 ## Advice
 
@@ -20,4 +17,10 @@ Click the version number to see the code changes for each component.
 
 | Component | Version |
 | --- | --- |
-| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.1.0](https://github.com/Informatievlaanderen/public-api/compare/v4.1.0...v4.1.0) |
+| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.1.1](https://github.com/Informatievlaanderen/public-api/compare/v4.1.0...v4.1.1) |
+| [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.8.2](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.8.1...v3.8.2) |
+| [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.9.3](https://github.com/Informatievlaanderen/postal-registry/compare/v2.9.2...v2.9.3) |
+| [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.10.2](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.10.1...v2.10.2) |
+| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.18.1](https://github.com/Informatievlaanderen/address-registry/compare/v2.17.1...v2.18.1) |
+| [Building](https://github.com/Informatievlaanderen/building-registry) | [2.18.2](https://github.com/Informatievlaanderen/building-registry/compare/v2.18.1...v2.18.2) |
+| [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.11.2](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.11.1...v3.11.2) |
