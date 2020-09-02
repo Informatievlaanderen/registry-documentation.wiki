@@ -17,7 +17,7 @@ Click the version number to see the code changes for each component.
 
 | Component | Version |
 | --- | --- |
-| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.1.1](https://github.com/Informatievlaanderen/public-api/compare/v4.1.0...v4.1.1) |
+| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.1.2](https://github.com/Informatievlaanderen/public-api/compare/v4.1.0...v4.1.2) |
 | [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.8.2](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.8.1...v3.8.2) |
 | [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.9.3](https://github.com/Informatievlaanderen/postal-registry/compare/v2.9.2...v2.9.3) |
 | [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.10.2](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.10.1...v2.10.2) |
