@@ -24,3 +24,4 @@ Click the version number to see the code changes for each component.
 | [Address](https://github.com/Informatievlaanderen/address-registry) | [2.18.2](https://github.com/Informatievlaanderen/address-registry/compare/v2.17.1...v2.18.2) |
 | [Building](https://github.com/Informatievlaanderen/building-registry) | [2.18.3](https://github.com/Informatievlaanderen/building-registry/compare/v2.18.1...v2.18.3) |
 | [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.11.3](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.11.1...v3.11.3) |
+| [Organisation](https://github.com/Informatievlaanderen/organisation-registry) | [1.52.1](https://github.com/Informatievlaanderen/organisation-registry/compare/v1.44.4...v1.52.1) |
