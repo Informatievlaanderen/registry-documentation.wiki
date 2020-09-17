@@ -1,4 +1,4 @@
-# Release 1.6.5 (TBD)
+# Release TBD
 
 These release notes document all functionality from a technical point of view.
 
