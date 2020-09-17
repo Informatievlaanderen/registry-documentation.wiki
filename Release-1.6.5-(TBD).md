@@ -5,6 +5,7 @@ These release notes document all functionality from a technical point of view.
 ## Changes
 
 * Feat: Provide generated C# API client at https://docs.basisregisters.vlaanderen.be/clients/csharp/v1
+* Fix: Fixed OpenAPI definition for List responses.
 
 ## Advice
 
