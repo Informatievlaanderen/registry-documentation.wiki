@@ -6,6 +6,7 @@ These release notes document all functionality from a technical point of view.
 
 * Feat: Provide generated C# API client at https://docs.basisregisters.vlaanderen.be/clients/csharp/v1
 * Fix: Fixed OpenAPI definition for List responses.
+* Chore: Redirect https://docs.beta.basisregisters.vlaanderen.be in preparation of phasing out.
 
 ## Advice
 
