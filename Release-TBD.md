@@ -22,7 +22,7 @@ Click the version number to see the code changes for each component.
 
 | Component | Version |
 | --- | --- |
-| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.3.2](https://github.com/Informatievlaanderen/public-api/compare/v4.3.1...v4.3.2) |
+| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.4.0](https://github.com/Informatievlaanderen/public-api/compare/v4.3.1...v4.4.0) |
 | [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.11.0](https://github.com/Informatievlaanderen/postal-registry/compare/v2.10.1...v2.11.0) |
 | [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.13.1](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.12.1...v2.13.1) |
 | [Address](https://github.com/Informatievlaanderen/address-registry) | [2.20.0](https://github.com/Informatievlaanderen/address-registry/compare/v2.19.2...v2.20.0) |
