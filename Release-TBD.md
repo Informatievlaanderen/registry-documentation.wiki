@@ -4,6 +4,9 @@ These release notes document all functionality from a technical point of view.
 
 ## Changes
 
+* Feature: Add `postInfoStatus` to `/v1/postinfo`.
+* Feature: Add `straatnaamStatus` to `/v1/straatnamen`.
+
 ## Advice
 
 * Anonymous requests will be limited in the future. [Request an API key](https://dynamicforms.crmiv.vlaanderen.be/DynamicForms/APIKey-aanvraag) to be future-proof.
@@ -16,3 +19,7 @@ Click the version number to see the code changes for each component.
 
 | Component | Version |
 | --- | --- |
+\| [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.11.0](https://github.com/Informatievlaanderen/postal-registry/compare/v2.10.1...v2.11.0) |
+| [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.13.1](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.12.1...v2.13.1) |
+| [Building](https://github.com/Informatievlaanderen/building-registry) | [2.20.1](https://github.com/Informatievlaanderen/building-registry/compare/v2.20.0...v2.20.1) |
+| [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.12.2](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.12.1...v3.12.2) |
