@@ -23,9 +23,11 @@ Click the version number to see the code changes for each component.
 
 | Component | Version |
 | --- | --- |
-| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.4.0](https://github.com/Informatievlaanderen/public-api/compare/v4.3.1...v4.4.0) |
-| [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.11.0](https://github.com/Informatievlaanderen/postal-registry/compare/v2.10.1...v2.11.0) |
-| [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.13.1](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.12.1...v2.13.1) |
-| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.20.0](https://github.com/Informatievlaanderen/address-registry/compare/v2.19.2...v2.20.0) |
-| [Building](https://github.com/Informatievlaanderen/building-registry) | [2.20.1](https://github.com/Informatievlaanderen/building-registry/compare/v2.20.0...v2.20.1) |
-| [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.13.0](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.12.1...v3.13.0) |
+| [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.5.0](https://github.com/Informatievlaanderen/public-api/compare/v4.3.1...v4.5.0) |
+| [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.11.0](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.10.0...v3.11.0) |
+| [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.13.0](https://github.com/Informatievlaanderen/postal-registry/compare/v2.10.1...v2.13.0) |
+| [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.15.0](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.12.1...v2.15.0) |
+| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.23.0](https://github.com/Informatievlaanderen/address-registry/compare/v2.19.2...v2.23.0) |
+| [Building](https://github.com/Informatievlaanderen/building-registry) | [2.23.0](https://github.com/Informatievlaanderen/building-registry/compare/v2.20.0...v2.23.0) |
+| [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.16.0](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.12.1...v3.16.0) |
+| [Organisation](https://github.com/Informatievlaanderen/organisation-registry) | [1.57.2](https://github.com/Informatievlaanderen/organisation-registry/compare/v1.56.0...v1.57.2) |
