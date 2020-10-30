@@ -1,15 +1,8 @@
-# Release 2020-11-05
+# Release TBD
 
 These release notes document all functionality from a technical point of view.
 
 ## Changes
-
-* Feature: Add `postInfoStatus` to `/v1/postinfo`.
-* Feature: Add `straatnaamStatus` to `/v1/straatnamen`.
-* Feature: Add `adresStatus` to `/v1/adressen`.
-* Feature: Add `perceelStatus` to `/v1/percelen`.
-* Fix: All buildings in [wfs.basisregisters.vlaanderen.be/gebouwen?request=GetCapabilities&service=wfs&version=2.0.0](https://wfs.basisregisters.vlaanderen.be/gebouwen?request=GetCapabilities&service=wfs&version=2.0.0) now have a valid geometry.
-* Fix: Statuspage at [/v1/status/import](https://api.basisregisters.vlaanderen.be/v1/status/import) does not cache results anymore.
 
 ## Advice
 
@@ -21,7 +14,7 @@ These release notes document all functionality from a technical point of view.
 
 Click the version number to see the code changes for each component.
 
-| Component | Version |
+<!-- | Component | Version |
 | --- | --- |
 | [Public Api](https://github.com/Informatievlaanderen/public-api) | [4.5.0](https://github.com/Informatievlaanderen/public-api/compare/v4.3.1...v4.5.0) |
 | [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.11.0](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.10.0...v3.11.0) |
@@ -30,4 +23,4 @@ Click the version number to see the code changes for each component.
 | [Address](https://github.com/Informatievlaanderen/address-registry) | [2.23.0](https://github.com/Informatievlaanderen/address-registry/compare/v2.19.2...v2.23.0) |
 | [Building](https://github.com/Informatievlaanderen/building-registry) | [2.23.0](https://github.com/Informatievlaanderen/building-registry/compare/v2.20.0...v2.23.0) |
 | [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.16.0](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.12.1...v3.16.0) |
-| [Organisation](https://github.com/Informatievlaanderen/organisation-registry) | [1.57.2](https://github.com/Informatievlaanderen/organisation-registry/compare/v1.56.0...v1.57.2) |
+| [Organisation](https://github.com/Informatievlaanderen/organisation-registry) | [1.57.2](https://github.com/Informatievlaanderen/organisation-registry/compare/v1.56.0...v1.57.2) | -->
