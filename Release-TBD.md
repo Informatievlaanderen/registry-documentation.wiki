@@ -1,4 +1,4 @@
-# Release TBD
+# Release 2020-11-05
 
 These release notes document all functionality from a technical point of view.
 
@@ -8,6 +8,7 @@ These release notes document all functionality from a technical point of view.
 * Feature: Add `straatnaamStatus` to `/v1/straatnamen`.
 * Feature: Add `adresStatus` to `/v1/adressen`.
 * Feature: Add `perceelStatus` to `/v1/percelen`.
+* Fix: All buildings in [wfs.basisregisters.vlaanderen.be/gebouwen?request=GetCapabilities&service=wfs&version=2.0.0](https://wfs.basisregisters.vlaanderen.be/gebouwen?request=GetCapabilities&service=wfs&version=2.0.0) now have a valid geometry.
 * Fix: Statuspage at [/v1/status/import](https://api.basisregisters.vlaanderen.be/v1/status/import) does not cache results anymore.
 
 ## Advice
