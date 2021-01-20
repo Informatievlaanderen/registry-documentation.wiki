@@ -4,7 +4,7 @@
 
 #### Huidige Release
 
-* [Release 2021-01-15](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2021-01-15)
+* [Release 2021-01-20](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2021-01-20)
 
 #### Archief
 
