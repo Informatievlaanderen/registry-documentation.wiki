@@ -5,6 +5,7 @@ These release notes document all functionality from a technical point of view.
 ## Changes
 
 * Docs: Changed names of status elements on [status page](https://basisregisters.vlaanderen.be/status).
+* Fix: 
 
 <!-- * Feat: Provide infastructure to translate projection names on the [status page](https://basisregisters.vlaanderen.be/status).
 * Fix: Translate some English error messages to Dutch.
@@ -31,4 +32,4 @@ Click the version number to see the code changes for each component.
 | [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.19.0](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.18.1...v2.19.0) |
 | [Address](https://github.com/Informatievlaanderen/address-registry) | [2.29.0](https://github.com/Informatievlaanderen/address-registry/compare/v2.28.0...v2.29.0) |
 | [Building](https://github.com/Informatievlaanderen/building-registry) | [2.28.3](https://github.com/Informatievlaanderen/building-registry/compare/v2.28.0...v2.28.3) |
-| [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.21.0](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.20.0...v3.21.0) | -->
+| [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.21.0](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.20.0...v3.21.0) |
