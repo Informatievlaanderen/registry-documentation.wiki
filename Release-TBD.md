@@ -5,7 +5,6 @@ These release notes document all functionality from a technical point of view.
 ## Changes
 
 * Docs: Changed names of status elements on [status page](https://basisregisters.vlaanderen.be/status).
-* Fix: 
 
 <!-- * Feat: Provide infastructure to translate projection names on the [status page](https://basisregisters.vlaanderen.be/status).
 * Fix: Translate some English error messages to Dutch.
