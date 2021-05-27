@@ -4,6 +4,10 @@ These release notes document all functionality from a technical point of view.
 
 ## Changes
 
+* Feature: `VolledigAdres` in address list is now optional.
+* Docs: status pagina remove unused cache status.
+* Docs: change `agentschap Informatie Vlaanderen` to `Digitaal Vlaanderen`
+
 <!--
 * Feature: Add /v1/{object}?status={status} endpoints for all objects except `postinfo`.
 * Feature: Add "snapshotting" to parcel.
