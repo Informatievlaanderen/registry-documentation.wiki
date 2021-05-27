@@ -27,6 +27,6 @@ Click the version number to see the code changes for each component.
 | [Municipality](https://github.com/Informatievlaanderen/municipality-registry) | [3.15.2](https://github.com/Informatievlaanderen/municipality-registry/compare/v3.14.1...v3.15.2) |
 | [PostalCode](https://github.com/Informatievlaanderen/postal-registry) | [2.18.1](https://github.com/Informatievlaanderen/postal-registry/compare/v2.17.1...v2.18.1) |
 | [StreetName](https://github.com/Informatievlaanderen/streetname-registry) | [2.21.0](https://github.com/Informatievlaanderen/streetname-registry/compare/v2.19.0...v2.21.0) |
-| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.31.0](https://github.com/Informatievlaanderen/address-registry/compare/v2.29.0...v2.31.0) |
+| [Address](https://github.com/Informatievlaanderen/address-registry) | [2.31.3](https://github.com/Informatievlaanderen/address-registry/compare/v2.29.0...v2.31.3) |
 | [Building](https://github.com/Informatievlaanderen/building-registry) | [2.29.0](https://github.com/Informatievlaanderen/building-registry/compare/v2.28.3...v2.29.0) |
 | [Parcel](https://github.com/Informatievlaanderen/parcel-registry) | [3.24.0](https://github.com/Informatievlaanderen/parcel-registry/compare/v3.21.0...v3.24.0) |
