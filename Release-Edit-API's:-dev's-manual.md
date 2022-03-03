@@ -1,5 +1,8 @@
 Assuming CRAB has been disabled we can take the following steps.
 
+# Caching
+- Deploy new version of [Redis populator](https://github.com/Informatievlaanderen/redis-populator)
+
 # Municipality
 
 - Producer needs an existing Kafka topic `prd.municipality` to put messages on.
