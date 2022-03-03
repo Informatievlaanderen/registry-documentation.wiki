@@ -1,4 +1,4 @@
-Assuming CRAB has been disabled we can take the following steps.
+Assuming CRAB has been disabled we can take the following steps in order.
 
 # Caching
 - Deploy new version of [Redis populator](https://github.com/Informatievlaanderen/redis-populator)
