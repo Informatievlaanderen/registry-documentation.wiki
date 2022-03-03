@@ -2,7 +2,7 @@ Assuming CRAB has been disabled we can take the following steps.
 
 # Municipality
 
-- Producer needs an existing Kafka topic to put messages on.
+- Producer needs an existing Kafka topic `prd.municipality` to put messages on.
 
 # StreetName
 
