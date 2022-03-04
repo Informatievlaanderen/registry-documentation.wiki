@@ -17,7 +17,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Migrate the existing streetnames to their new aggregate.
 - Scale up projections temporarily.
-- Set toggle to use V2 after projections are done.
+- Set toggle to use V2 on api and projector after projections are done.
 
 # Address
 - Change WFS/WMS views to use latest projections.
