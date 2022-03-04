@@ -9,6 +9,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Municipality
 
 - Producer needs an existing Kafka topic `prd.municipality` to put messages on.
+- After deployment call projector to start the projections (Postman).
 
 # StreetName
 
