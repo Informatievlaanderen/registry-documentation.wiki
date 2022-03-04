@@ -18,6 +18,9 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Scale up projections temporarily.
 - Set toggle to use V2 after projections are done.
 
+# Address
+- Change WFS/WMS views to use latest projections.
+
 # Public Api
 
 - Enable edit toggles.
