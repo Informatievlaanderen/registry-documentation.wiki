@@ -14,6 +14,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # StreetName
 
 - Consumer needs to run first, which create the new aggregates.
+- Turn off projections (enabling after aggregates are migrated increases performance).
 - Migrate the existing streetnames to their new aggregate.
 - Scale up projections temporarily.
 - Set toggle to use V2 after projections are done.
