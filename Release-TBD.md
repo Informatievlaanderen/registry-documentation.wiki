@@ -7,8 +7,7 @@ These release notes document all functionality from a technical point of view.
 * Feature: all registries have been upgraded to .NET 6.
 * Feature: Address now has an WMS/WFS.
 * Fix: resolved an issue in the OpenApi specification for the examples of the `v2` endpoints.
-
-* Docs: 
+* Docs: added texts concerning throttling.
 
 <!--
 * Feature: Add /v1/{object}?status={status} endpoints for all objects except `postinfo`.
