@@ -18,8 +18,7 @@ These release notes document all functionality from a technical point of view.
 
 ## Advice
 
-* Anonymous requests will be limited in the future. [Request an API key](https://dynamicforms.crmiv.vlaanderen.be/DynamicForms/APIKey-aanvraag) to be future-proof.
-* Use `https://api.basisregisters.vlaanderen.be/v1/` as the root instead of `https://basisregisters.vlaanderen.be/api/v1/` to be future-proof.
+* Anonymous requests is now limited. [Request an API key](https://dynamicforms.crmiv.vlaanderen.be/DynamicForms/APIKey-aanvraag) to not share anonymous usage.
 
 ## Updated Components
 
