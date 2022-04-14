@@ -8,6 +8,7 @@ These release notes document all functionality from a technical point of view.
 * Feature: Address now has an WMS/WFS.
 * Fix: resolved an issue in the OpenApi specification for the examples of the `v2` endpoints.
 * Docs: added texts concerning throttling.
+* Docs: added text about common error messages.
 
 <!--
 * Feature: Add /v1/{object}?status={status} endpoints for all objects except `postinfo`.
