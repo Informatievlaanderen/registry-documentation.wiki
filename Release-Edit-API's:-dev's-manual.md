@@ -21,6 +21,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # Address
 - Find an offset for the consumption of streetname, where migration hasn't started just yet to increase performance.
+Set the offset in the task definition setting `StreetNameTopicOffset`.
 - Change WFS/WMS views to use latest projections.
 
 # Public Api
