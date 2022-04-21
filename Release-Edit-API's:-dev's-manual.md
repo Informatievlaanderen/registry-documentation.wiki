@@ -20,6 +20,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Set toggle to use V2 on api and projector after projections are done.
 
 # Address
+- Find an offset for the consumption of streetname, where migration hasn't started just yet to increase performance.
 - Change WFS/WMS views to use latest projections.
 
 # Public Api
