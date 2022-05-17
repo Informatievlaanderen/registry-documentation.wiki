@@ -20,8 +20,12 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Set toggle to use V2 on api and projector after projections are done.
 
 # Address
+- Consumer needs to run first, which create the new aggregates.
+- Turn off projections (enabling after aggregates are migrated increases performance).
 - Find an offset for the consumption of streetname, where migration hasn't started just yet to increase performance.
 Set the offset in the task definition setting `StreetNameTopicOffset`.
+- Scale up projections temporarily.
+- Set toggle to use V2 on api and projector after projections are done.
 - Change WFS/WMS views to use latest projections.
 
 # Public Api
