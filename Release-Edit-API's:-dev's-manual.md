@@ -28,6 +28,9 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 - Set toggle to use V2 on api and projector after projections are done.
 - Change WFS/WMS views to use latest projections.
 
+# Building
+- Projections (legacy-syndication) have a bit `ALTER COLUMN` statement. May want to execute it separately.
+
 # Public Api
 
 - Enable edit toggles.
