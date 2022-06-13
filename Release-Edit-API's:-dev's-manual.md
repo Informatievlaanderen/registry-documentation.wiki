@@ -29,7 +29,7 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 - Change WFS/WMS views to use latest projections.
 
 # Building
-- Projections (legacy-syndication) have a bit `ALTER COLUMN` statement. May want to execute it separately.
+- Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 
 # Public Api
 
