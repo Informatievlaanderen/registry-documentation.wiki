@@ -1,5 +1,8 @@
 Assuming CRAB has been disabled we can take the following steps in order.
 
+# Testbestand
+- Consider disabling making a new testbestand for the duration of the migration, testbestand takes up a considerable load and may cause other systems to timeout.
+
 # Database
 - Take snapshot of current state
 
