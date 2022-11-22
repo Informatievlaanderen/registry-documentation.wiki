@@ -36,11 +36,13 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 
 # Building
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
+- The address consumer needs to run before migration.
 
 # Parcel
 - Before migration GRAR-3581 needs to be fixed. 
   - Run the importer with `until` timestamp from last import with the selected keys (FileBased).
   - The generated files should be processed by the `FixGrar3581` console.
+- The address consumer needs to run before migration.
 
 # Public Api
 
