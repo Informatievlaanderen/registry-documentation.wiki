@@ -12,13 +12,18 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Caching
 - Deploy new version of [Redis populator](https://github.com/Informatievlaanderen/redis-populator)
 
+# Postal
+
+- Producer needs an existing Kafka topic `prd.postalinfo`, `prd.postalinfo.snapshot.oslo` to put messages on.
+
 # Municipality
 
-- Producer needs an existing Kafka topic `prd.municipality` to put messages on.
+- Producer needs an existing Kafka topic `prd.municipality`, `prd.municipality.snapshot.oslo` to put messages on.
 - After deployment call projector to start the projections (Postman).
 
 # StreetName
 
+- Producer needs an existing Kafka topic `prd.streetname`, `prd.streetname.snapshot.oslo` to put messages on.
 - Consumer needs to run first, which create the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Migrate the existing streetnames to their new aggregate.
@@ -26,6 +31,8 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Set toggle to use V2 on api and projector after projections are done.
 
 # Address
+
+- Producer needs an existing Kafka topic `prd.address`, `prd.address.snapshot.oslo` to put messages on.
 - Consumer needs to run first, which create the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Find an offset for the consumption of streetname, where migration hasn't started just yet to increase performance.
@@ -35,11 +42,15 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 - Change WFS/WMS views to use latest projections.
 
 # Building
+
+- Producer needs an existing Kafka topic `prd.building`, `prd.building.snapshot.oslo`, `prd.buildingunit.snapshot.oslo` to put messages on.
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - The address consumer needs to run before migration.
 - Change WMS/WFS views to use latest projections.
 
 # Parcel
+
+- Producer needs an existing Kafka topic `prd.parcel`, `prd.parcel.snapshot.oslo` to put messages on.
 - Before migration GRAR-3581 needs to be fixed. 
   - Run the importer with `until` timestamp from last import with the selected keys (FileBased).
   - The generated files should be processed by the `FixGrar3581` console.
