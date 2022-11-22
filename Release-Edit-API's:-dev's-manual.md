@@ -37,6 +37,7 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 # Building
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - The address consumer needs to run before migration.
+- Change WMS/WFS views to use latest projections.
 
 # Parcel
 - Before migration GRAR-3581 needs to be fixed. 
