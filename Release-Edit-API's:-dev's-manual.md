@@ -54,7 +54,10 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 - Before migration GRAR-3581 needs to be fixed. 
   - Run the importer with `until` timestamp from last import with the selected keys (FileBased).
   - The generated files should be processed by the `FixGrar3581` console.
+- Toggle off the commandhandling in `Consumer.Address`.
 - The address consumer needs to run before migration.
+- Run migration.
+- After migration complete toggle on the commandhandling in `Consumer.Address`.
 
 # Public Api
 
