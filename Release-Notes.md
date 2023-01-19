@@ -4,10 +4,13 @@
 
 #### Huidige Release
 
-* [Release 2022-11-07](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2022-11-07)
+* [Release 2022-01-23](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2022-01-23)
 
 #### Archief
 
+* [Release 2022-12-14](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2022-12-14)
+* [Release 2022-11-15](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2022-11-15)
+* [Release 2022-11-07](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2022-11-07)
 * [Release 2022-11-02](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2022-11-02)
 * [Release 2022-04-19](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2022-04-19)
 * [Release 2022-02-21](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2022-02-21)
