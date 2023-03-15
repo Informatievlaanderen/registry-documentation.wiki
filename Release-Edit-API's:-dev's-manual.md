@@ -53,6 +53,7 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 
 # Parcel
 
+- Once CRAB is frozen (read-only), active addresses linked to Parcel should all get a bump in CRAB and importers should first process these changes before continueing.
 - Producer needs an existing Kafka topic `parcel`, `parcel.snapshot.oslo` to put messages on.
 - Before migration GRAR-3581 needs to be fixed. 
   - Run the importer with `until` timestamp from last import with the selected keys (FileBased).
