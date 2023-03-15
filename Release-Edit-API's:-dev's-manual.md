@@ -12,6 +12,9 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Caching
 - Deploy new version of [Redis populator](https://github.com/Informatievlaanderen/redis-populator)
 
+# Maintenance
+- Disable maintenance task to rebuild indexes and enable it once migrations & projections are done.
+
 # Postal
 
 - Producer needs an existing Kafka topic `prd.postalinfo`, `prd.postalinfo.snapshot.oslo` to put messages on.
