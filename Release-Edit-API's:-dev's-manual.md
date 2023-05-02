@@ -15,6 +15,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Take snapshot of current state
 
 # Caching
+- Clear Cache from ACC
 - Deploy new version of [Redis populator](https://github.com/Informatievlaanderen/redis-populator)
 
 # Maintenance
