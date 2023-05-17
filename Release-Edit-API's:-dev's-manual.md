@@ -1,5 +1,8 @@
 Assuming CRAB has been disabled we can take the following steps in order.
 
+# Copy API keys
+- Copy the keys from old prd to new, make sure to adjust plan id's.
+
 # Config (taskdef)
 - change url's to production url's
 - change environment to prd/production
