@@ -42,7 +42,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # StreetName
 
-- Producer needs an existing Kafka topic `streetname`, `streetname.snapshot.oslo` to put messages on.
+- Producer needs a clean existing Kafka topic `streetname`, `streetname.snapshot.oslo` to put messages on.
 - Consumer needs to run first, which create the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Migrate the existing streetnames to their new aggregate.
@@ -51,7 +51,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # Address
 
-- Producer needs an existing Kafka topic `address`, `address.snapshot.oslo` to put messages on.
+- Producer needs a clean existing Kafka topic `address`, `address.snapshot.oslo` to put messages on.
 - Consumer needs to run first, which create the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Find an offset for the consumption of streetname, where migration hasn't started just yet to increase performance.
@@ -62,7 +62,7 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 
 # Building
 
-- Producer needs an existing Kafka topic `building`, `building.snapshot.oslo`, `buildingunit.snapshot.oslo` to put messages on.
+- Producer needs a clean existing Kafka topic `building`, `building.snapshot.oslo`, `buildingunit.snapshot.oslo` to put messages on.
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - The address consumer needs to run before migration.
 - Change WMS/WFS views to use latest projections.
@@ -70,7 +70,7 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 # Parcel
 
 - Once CRAB is frozen (read-only), active addresses linked to Parcel should all get a bump in CRAB and importers should first process these changes before continueing.
-- Producer needs an existing Kafka topic `parcel`, `parcel.snapshot.oslo` to put messages on.
+- Producer needs a clean existing Kafka topic `parcel`, `parcel.snapshot.oslo` to put messages on.
 - Before migration GRAR-3581 needs to be fixed. 
   - Run the importer with `until` timestamp from last import with the selected keys (FileBased).
   - The generated files should be processed by the `FixGrar3581` console.
