@@ -1,3 +1,7 @@
+# The Day Before
+- put all services to count 0
+- disable all scheduled tasks
+
 Assuming CRAB has been disabled we can take the following steps in order.
 
 # Database
