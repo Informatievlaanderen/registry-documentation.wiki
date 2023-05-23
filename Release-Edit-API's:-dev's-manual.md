@@ -15,9 +15,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Logging
 - Consider setting log level to information for the migrators/consumers during the migration period.
 
-# Ticketing service
-- Clear the acc ticketing data.
-
 # Testbestand / Downloadbestand
 - Consider disabling making a new testbestand for the duration of the migration, testbestand takes up a considerable load and may cause other systems to timeout.
 - Configure scheduled task to use new url's for `adreskoppelingen`.
@@ -84,7 +81,10 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 
 - Enable edit toggles.
 
-# Ticketing
+# Right Before Go Live
+
+# Ticketing service
+- Clear the acc ticketing data.
 - Migrate uncompleted tickets, check with WR
 
 # Config
