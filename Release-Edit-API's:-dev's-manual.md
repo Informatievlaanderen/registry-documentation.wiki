@@ -54,6 +54,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Migrate the existing streetnames to their new aggregate.
 - Scale up projections temporarily.
 - Set toggle to use V2 on api and projector after projections are done.
+- Disable consumer
 
 # Address
 
