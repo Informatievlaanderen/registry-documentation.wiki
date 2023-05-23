@@ -1,5 +1,11 @@
 Assuming CRAB has been disabled we can take the following steps in order.
 
+# Database
+- Set in Read only mode
+- Take snapshot of current state
+- Copy to new environment
+- Restore and link user
+
 # Copy API keys
 - Copy the keys from old prd to new, make sure to adjust plan id's.
 
@@ -17,12 +23,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Consider disabling making a new testbestand for the duration of the migration, testbestand takes up a considerable load and may cause other systems to timeout.
 - Configure scheduled task to use new url's for `adreskoppelingen`.
 - Configure scheduled task to use new filename `[DATE]-Downloadbestand-Gebouwen-Adressenregister`.
-
-# Database
-- Set in Read only mode
-- Take snapshot of current state
-- Copy to new environment
-- Restore and link user
 
 # Caching
 - Clear Cache from ACC
@@ -82,3 +82,6 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 # Public Api
 
 - Enable edit toggles.
+
+# Ticketing
+- Migrate uncompleted tickets, check with WR
