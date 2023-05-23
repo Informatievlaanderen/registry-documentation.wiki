@@ -27,6 +27,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Disable maintenance task to rebuild indexes and enable it once migrations & projections are done.
 
 # Parcel part 1
+- Mogelijks vroeger al doen voor de freeze?
 - Once CRAB is frozen (read-only), active addresses linked to Parcel should all get a bump in CRAB and importers should first process these changes before continueing.
 - Producer needs a clean existing Kafka topic `parcel`, `parcel.snapshot.oslo` to put messages on.
 - Before migration GRAR-3581 needs to be fixed. 
