@@ -10,7 +10,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Copy the keys from old prd to new, make sure to adjust plan id's.
 
 # Config (taskdef)
-- change url's to production url's
 - change environment to prd/production
 
 # Logging
@@ -87,3 +86,6 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 
 # Ticketing
 - Migrate uncompleted tickets, check with WR
+
+# Config
+- change url's to production url's
