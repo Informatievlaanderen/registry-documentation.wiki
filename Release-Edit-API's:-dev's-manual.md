@@ -89,3 +89,6 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 
 # Config
 - change url's to production url's
+
+# Maintenance
+- Enable maintenance
