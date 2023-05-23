@@ -22,7 +22,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # Caching
 - Clear Cache from ACC
-- Deploy new version of [Redis populator](https://github.com/Informatievlaanderen/redis-populator)
 
 # Maintenance
 - Disable maintenance task to rebuild indexes and enable it once migrations & projections are done.
