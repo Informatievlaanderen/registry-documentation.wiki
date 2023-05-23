@@ -91,6 +91,9 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 
 # Right Before Go Live
 
+# Scaling
+- Scale down Consumer, Projections, BackOfficeProjections, ...
+
 # Ticketing service
 - Clear the acc ticketing data.
 - Migrate uncompleted tickets, check with WR
