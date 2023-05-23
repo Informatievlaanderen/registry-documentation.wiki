@@ -31,8 +31,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Maintenance
 - Disable maintenance task to rebuild indexes and enable it once migrations & projections are done.
 
-
-# Parcel
+# Parcel part 1
 - Once CRAB is frozen (read-only), active addresses linked to Parcel should all get a bump in CRAB and importers should first process these changes before continueing.
 - Producer needs a clean existing Kafka topic `parcel`, `parcel.snapshot.oslo` to put messages on.
 - Before migration GRAR-3581 needs to be fixed. 
@@ -75,7 +74,7 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 - The address consumer needs to run before migration.
 - Change WMS/WFS views to use latest projections.
 
-# Parcel
+# Parcel part 2
 
 - Toggle off the commandhandling in `Consumer.Address`.
 - The address consumer needs to run before migration.
