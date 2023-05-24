@@ -1,20 +1,22 @@
 # The Day Before
-- put all services to count 0 in new environment
-- disable all scheduled tasks in new environment
+- put all services to count 0 in new environment.
+- disable all scheduled tasks in new environment.
+- Clear Cache from new environment.
+- Disable maintenance task to rebuild indexes.
 
 Assuming CRAB has been disabled we can take the following steps in order.
 
 # Database
-- Set in Read only mode
-- Take snapshot/backup of current state
-- Copy to new environment
-- Restore and link user
+- Set in Read only mode.
+- Take snapshot/backup of current state.
+- Copy to new environment.
+- Restore and link user.
 
 # Copy API keys
 - Copy the keys from old prd to new, make sure to adjust plan id's.
 
 # Config (taskdef)
-- change environment to prd/production
+- change environment to prd/production.
 
 # Logging
 - Consider setting log level to information for the migrators/consumers during the migration period.
@@ -23,12 +25,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Consider disabling making a new testbestand for the duration of the migration, testbestand takes up a considerable load and may cause other systems to timeout.
 - Configure scheduled task to use new url's for `adreskoppelingen`.
 - Configure scheduled task to use new filename `[DATE]-Downloadbestand-Gebouwen-Adressenregister`.
-
-# Caching
-- Clear Cache from ACC
-
-# Maintenance
-- Disable maintenance task to rebuild indexes and enable it once migrations & projections are done.
 
 # Parcel part 1
 - Mogelijks vroeger al doen voor de freeze?
