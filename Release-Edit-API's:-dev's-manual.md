@@ -1,6 +1,6 @@
 # The Day Before
-- put all services to count 0
-- disable all scheduled tasks
+- put all services to count 0 in new environment
+- disable all scheduled tasks in new environment
 
 Assuming CRAB has been disabled we can take the following steps in order.
 
