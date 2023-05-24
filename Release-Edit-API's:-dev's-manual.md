@@ -63,10 +63,13 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Address
 
 - Producer needs a clean existing Kafka topic `address`, `address.migration`, `address.snapshot.oslo` to put messages on.
-- Consumer needs to run first, which create the new aggregates.
+- Only start producer, not snapshot producer.
+- Consumer needs to run first, which creates the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Find an offset for the consumption of streetname, where migration hasn't started just yet to increase performance.
 Set the offset in the task definition setting `StreetNameTopicOffset`.
+
+After producer is caught up
 - Scale up projections temporarily.
 - Set toggle to use V2 on api and projector after projections are done.
 - Change WFS/WMS views to use latest projections.
