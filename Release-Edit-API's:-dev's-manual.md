@@ -1,8 +1,7 @@
 # The Day Before
-- put all services to count 0 in new environment.
-- disable all scheduled tasks in new environment.
+- Put all services to count 0 in new environment.
+- Disable all scheduled tasks in new environment.
 - Clear Cache from new environment.
-- Disable maintenance task to rebuild indexes.
 
 Assuming CRAB has been disabled we can take the following steps in order.
 
@@ -22,7 +21,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Consider setting log level to information for the migrators/consumers during the migration period.
 
 # Testbestand / Downloadbestand
-- Consider disabling making a new testbestand for the duration of the migration, testbestand takes up a considerable load and may cause other systems to timeout.
 - Configure scheduled task to use new url's for `adreskoppelingen`.
 - Configure scheduled task to use new filename `[DATE]-Downloadbestand-Gebouwen-Adressenregister`.
 
