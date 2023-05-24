@@ -1,6 +1,7 @@
 # The Day Before
 - Put all services to count 0 in new environment.
 - Disable all scheduled tasks in new environment.
+- Clear kafka topics
 - Clear Cache from new environment.
 
 Assuming CRAB has been disabled we can take the following steps in order.
@@ -31,11 +32,13 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Postal
 
 - Producer needs an existing Kafka topic `postalinfo`, `postalinfo.snapshot.oslo` to put messages on.
+- Setup KSQL.
 
 # Municipality
 
 - Producer needs an existing Kafka topic `municipality`, `municipality.snapshot.oslo` to put messages on.
 - After deployment call projector to start the projections (Postman).
+- Setup KSQL.
 
 # StreetName
 
@@ -48,7 +51,8 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Migrate the existing streetnames to their new aggregate.
 - Scale up projections temporarily.
 - Set toggle to use V2 on api and projector after projections are done.
-- Disable consumer
+- Disable consumer.
+- Setup KSQL.
 
 # Address
 
@@ -63,6 +67,7 @@ After producer is caught up
 - Scale up projections temporarily.
 - Set toggle to use V2 on api and projector after projections are done.
 - Change WFS/WMS views to use latest projections.
+- Setup KSQL.
 
 # Building
 
@@ -70,6 +75,7 @@ After producer is caught up
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - The address consumer needs to run before migration.
 - Change WMS/WFS views to use latest projections.
+- Setup KSQL.
 
 # Parcel part 2
 
@@ -85,6 +91,7 @@ After producer is caught up
 # Testbestand / Downloadbestand
 - Configure scheduled task to use new url's for `adreskoppelingen`.
 - Configure scheduled task to use new filename `[DATE]-Downloadbestand-Gebouwen-Adressenregister`.
+- Setup KSQL.
 
 # Right Before Go Live
 
