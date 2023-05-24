@@ -20,10 +20,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Logging
 - Consider setting log level to information for the migrators/consumers during the migration period.
 
-# Testbestand / Downloadbestand
-- Configure scheduled task to use new url's for `adreskoppelingen`.
-- Configure scheduled task to use new filename `[DATE]-Downloadbestand-Gebouwen-Adressenregister`.
-
 # Parcel part 1
 - Mogelijks vroeger al doen voor de freeze?
 - Once CRAB is frozen (read-only), active addresses linked to Parcel should all get a bump in CRAB and importers should first process these changes before continueing.
@@ -85,6 +81,10 @@ After producer is caught up
 # Public Api
 
 - Enable edit toggles.
+
+# Testbestand / Downloadbestand
+- Configure scheduled task to use new url's for `adreskoppelingen`.
+- Configure scheduled task to use new filename `[DATE]-Downloadbestand-Gebouwen-Adressenregister`.
 
 # Right Before Go Live
 
