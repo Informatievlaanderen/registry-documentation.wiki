@@ -32,12 +32,15 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Postal
 
 - Producer needs an existing Kafka topic `postalinfo`, `postalinfo.snapshot.oslo` to put messages on.
+- Reset LastChangedList.
+- Start producers.
 - Setup KSQL.
 
 # Municipality
 
 - Producer needs an existing Kafka topic `municipality`, `municipality.snapshot.oslo` to put messages on.
-- After deployment call projector to start the projections (Postman).
+- Reset LastChangedList.
+- Start producers.
 - Setup KSQL.
 
 # StreetName
