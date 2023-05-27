@@ -17,6 +17,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # Config (taskdef)
 - change environment to prd/production.
+- remove consumer suffixes for testruns.
 
 # Logging
 - Consider setting log level to information for the migrators/consumers during the migration period.
