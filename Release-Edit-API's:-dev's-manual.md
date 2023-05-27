@@ -53,6 +53,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Migrate the existing streetnames to their new aggregate.
 - Scale up projections temporarily.
+- Reset LastChangedList.
 - Set toggle to use V2 on api and projector after projections are done.
 - Disable consumer.
 - Setup KSQL.
@@ -68,6 +69,7 @@ Set the offset in the task definition setting `StreetNameTopicOffset`.
 
 After producer is caught up
 - Scale up projections temporarily.
+- Reset LastChangedList.
 - Set toggle to use V2 on api and projector after projections are done.
 - Change WFS/WMS views to use latest projections.
 - Setup KSQL.
@@ -77,6 +79,7 @@ After producer is caught up
 - Producer needs a clean existing Kafka topic `building-buildingunit`, `building-buildingunit.migration`, `building.snapshot.oslo`, `buildingunit.snapshot.oslo` to put messages on.
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - The address consumer needs to run before migration.
+- Reset LastChangedList.
 - Change WMS/WFS views to use latest projections.
 - Setup KSQL.
 
@@ -85,6 +88,7 @@ After producer is caught up
 - Toggle off the commandhandling in `Consumer.Address`.
 - The address consumer needs to run before migration.
 - Run migration.
+- Reset LastChangedList.
 - After migration complete toggle on the commandhandling in `Consumer.Address`.
 
 # Public Api
