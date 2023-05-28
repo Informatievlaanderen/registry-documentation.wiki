@@ -23,9 +23,9 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Consider setting log level to information for the migrators/consumers during the migration period.
 
 # Parcel part 1
-- Mogelijks vroeger al doen voor de freeze?
+- Can we do this before freeze?
 - Once CRAB is frozen (read-only), active addresses linked to Parcel should all get a bump in CRAB and importers should first process these changes before continueing.
-- Producer needs a clean existing Kafka topic `parcel`, `parcel.snapshot.oslo` to put messages on.
+- Producer needs a clean existing Kafka topics `parcel`, `parcel.migration` and `parcel.snapshot.oslo` to put messages on.
 - Before migration GRAR-3581 needs to be fixed. 
   - Run the importer with `until` timestamp from last import with the selected keys (FileBased).
   - The generated files should be processed by the `FixGrar3581` console.
