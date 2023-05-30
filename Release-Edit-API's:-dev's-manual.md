@@ -48,8 +48,9 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 - Producer needs a clean existing Kafka topic `streetname`, `streetname.snapshot.oslo` to put messages on.
 - Set Consumer, Projections, BackOfficeProjections to higher cpu/memory.
+- Only start producer, not snapshot producer.
 - Start producer so it already can fill up the messages, but only start `StreetNameRegistry.Producer.ProducerMigrateProjections`.
-  - Set Position to start migration.
+  - Set Position to start migration (see projectionstates of legacy projections).
 - Start BackOffice API, check load balancer healthy status.
 - Consumer needs to run first, which create the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
@@ -64,6 +65,8 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 - Producer needs a clean existing Kafka topic `address`, `address.migration`, `address.snapshot.oslo` to put messages on.
 - Only start producer, not snapshot producer.
+- Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
+  - Set Position to start migration (see projectionstates of legacy projections).
 - Consumer needs to run first, which creates the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Find an offset for the consumption of streetname, where migration hasn't started just yet to increase performance.
@@ -79,6 +82,8 @@ After producer is caught up
 # Building
 
 - Producer needs a clean existing Kafka topic `building-buildingunit`, `building-buildingunit.migration`, `building.snapshot.oslo`, `buildingunit.snapshot.oslo` to put messages on.
+- Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
+  - Set Position to start migration (see projectionstates of legacy projections).
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - The address consumer needs to run before migration.
 - Reset LastChangedList.
@@ -88,6 +93,8 @@ After producer is caught up
 # Parcel part 2
 
 - Toggle off the commandhandling in `Consumer.Address`.
+- Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
+  - Set Position to start migration (see projectionstates of legacy projections).
 - The address consumer needs to run before migration.
 - Run migration.
 - Reset LastChangedList.
