@@ -70,7 +70,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 After producer is caught up
 - Scale up projections temporarily.
-- Set toggle to use V2 on api and projector after projections are done.
 - Change WFS/WMS views to use latest projections.
 - Setup KSQL.
 
