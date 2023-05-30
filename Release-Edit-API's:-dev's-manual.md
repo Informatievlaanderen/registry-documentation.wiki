@@ -67,8 +67,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Set Position to start migration (see projectionstates of legacy projections).
 - Consumer needs to run first, which creates the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
-- Find an offset for the consumption of streetname, where migration hasn't started just yet to increase performance.
-Set the offset in the task definition setting `StreetNameTopicOffset`.
 
 After producer is caught up
 - Scale up projections temporarily.
