@@ -47,9 +47,10 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # StreetName
 
 - Producer needs a clean existing Kafka topic `streetname`, `streetname.snapshot.oslo` to put messages on.
-- Set Consumer, Projections, BackOfficeProjections to higher cpu/memory
-- Start producer so it already can fill up the messages.
-- Start BackOffice API, check load balancer healthy status
+- Set Consumer, Projections, BackOfficeProjections to higher cpu/memory.
+- Start producer so it already can fill up the messages, but only start `StreetNameRegistry.Producer.ProducerMigrateProjections`.
+  - Set Position to start migration.
+- Start BackOffice API, check load balancer healthy status.
 - Consumer needs to run first, which create the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Migrate the existing streetnames to their new aggregate.
