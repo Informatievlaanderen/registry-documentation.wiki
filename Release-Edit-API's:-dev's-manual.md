@@ -66,6 +66,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
   - Set Position to start migration (see projectionstates of legacy projections).
 - Consumer needs to run first, which creates the new aggregates.
+- Start BackOffice API, check load balancer healthy status.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 
 After producer is caught up
