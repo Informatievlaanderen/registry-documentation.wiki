@@ -81,6 +81,7 @@ After producer is caught up
   - Set Position to start migration (see projectionstates of legacy projections).
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - The address consumer needs to run before migration.
+- Start BackOffice API, check load balancer healthy status.
 - Change WMS/WFS views to use latest projections.
 - Setup KSQL.
 
@@ -90,6 +91,7 @@ After producer is caught up
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
   - Set Position to start migration (see projectionstates of legacy projections).
 - The address consumer needs to run before migration.
+- Start BackOffice API, check load balancer healthy status.
 - Run migration.
 - After migration complete toggle on the commandhandling in `Consumer.Address`.
 
