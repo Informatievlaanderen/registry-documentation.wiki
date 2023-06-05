@@ -71,6 +71,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 After producer is caught up
 - Set Projection states to last legacy projection position.
+  `snapshot producer`, `v2 in legacy`, `v2 in extract`, `wfs & wms`
 - Scale up projections temporarily.
 - Change WFS/WMS views to use latest projections.
 - Setup KSQL.
