@@ -81,9 +81,10 @@ After producer is caught up
 - Producer needs a clean existing Kafka topic `building-buildingunit`, `building-buildingunit.migration`, `building.snapshot.oslo`, `buildingunit.snapshot.oslo` to put messages on.
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
   - Set Position to start migration (see projectionstates of legacy projections).
-- Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - The address consumer needs to run before migration.
 - Start BackOffice API, check load balancer healthy status.
+- Start migration.
+- Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - Change WMS/WFS views to use latest projections.
 - Setup KSQL.
 
