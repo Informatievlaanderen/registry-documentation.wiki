@@ -84,6 +84,7 @@ After producer is caught up
 - Start BackOffice API, check load balancer healthy status.
 - The address Kafka consumer needs to be completely up to date with all the produced addresses.
 - Start migration.
+- Monitor resources during migration in ddog (infrastructure -> containers -> migrator)
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - Change WMS/WFS views to use latest projections.
 - Setup KSQL.
