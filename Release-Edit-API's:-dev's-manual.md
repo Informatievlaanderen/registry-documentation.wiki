@@ -70,6 +70,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 
 After producer is caught up
+- Set Projection states to last legacy projection position.
 - Scale up projections temporarily.
 - Change WFS/WMS views to use latest projections.
 - Setup KSQL.
