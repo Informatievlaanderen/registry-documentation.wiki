@@ -70,7 +70,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 
 After producer is caught up
-- Set Projection states to last legacy projection position.
+- First start the projections, then shutdown service (task count = 0 & wait task = `stopped`), set Projection states to last legacy projection position.
   `snapshot producer`, `v2 in legacy`, `v2 in extract`, `wfs & wms`
 - Scale up projections temporarily.
 - Change WFS/WMS views to use latest projections.
