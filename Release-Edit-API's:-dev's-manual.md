@@ -93,6 +93,7 @@ After producer is caught up
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
   - Set Position to start migration (see projectionstates of legacy projections).
 - The address consumer needs to run before migration.
+- Export/Import all CRAB parcel-adres relations. First export all relations via a CSV export through SSMS > database > Tasks > Export Data. Use the query mentioned in the Doorlooptijd Confluence page. Then import the CSV data in the parcel-registry-events database to a new table [ParcelRegistryMigration].[CrabAddresses]. The columns should be [CaPaKey] [nvarchar](50) NOT NULL, [huisNummerId] [int] NOT NULL, [subAdresId] [int] NULL. The import and table creation can be done through the Import flat file wizard. The [ParcelRegistryMigration] schema should be created in advance.
 - Run migration.
 - After migration complete toggle on the commandhandling in `Consumer.Address`.
 
