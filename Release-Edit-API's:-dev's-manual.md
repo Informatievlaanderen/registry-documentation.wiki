@@ -22,11 +22,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Logging
 - Consider setting log level to information for the migrators/consumers during the migration period.
 
-# Parcel part 1
-- Can we do this before freeze?
-- Once CRAB is frozen (read-only), active addresses linked to Parcel should all get a bump in CRAB and importers should first process these changes before continueing.
-- Producer needs a clean existing Kafka topics `parcel`, `parcel.migration` and `parcel.snapshot.oslo` to put messages on.
-
 # Postal
 
 - Producer needs an existing Kafka topic `postalinfo`, `postalinfo.snapshot.oslo` to put messages on.
@@ -86,15 +81,15 @@ After producer is caught up
 - Change WMS/WFS views to use latest projections.
 - Setup KSQL.
 
-# Parcel part 2
+# Parcel
 
+- Producer needs a clean existing Kafka topics `parcel`, `parcel.migration` and `parcel.snapshot.oslo` to put messages on.
 - Start BackOffice API, check load balancer healthy status.
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
   - Set Position to start migration (see projectionstates of legacy projections).
 - The address consumer needs to run before migration.
-- Export/Import all CRAB parcel-adres relations. First export all relations via a CSV export through SSMS > database > Tasks > Export Data. Use the query mentioned in the Doorlooptijd Confluence page. Then import the CSV data in the parcel-registry-events database to a new table [ParcelRegistryMigration].[CrabAddresses]. The columns should be [CaPaKey] [nvarchar](50) NOT NULL, [huisNummerId] [int] NOT NULL, [subAdresId] [int] NULL. The import and table creation can be done through the Import flat file wizard. The [ParcelRegistryMigration] schema should be created in advance.
+- Export/Import all CRAB parcel-adres relations. First export all relations via a CSV export through SSMS > database > Tasks > Export Data. Use the query mentioned in the Doorlooptijd Confluence page. Then import the CSV data in the parcel-registry-events database to a new table `[ParcelRegistryMigration].[CrabAddresses]`. The columns should be `[CaPaKey] [nvarchar](50) NOT NULL, [huisNummerId] [int] NOT NULL, [subAdresId] [int] NULL`. The import and table creation can be done through the Import flat file wizard. The `[ParcelRegistryMigration]` schema should be created in advance.
 - Run migration.
-- After migration complete toggle on the commandhandling in `Consumer.Address`.
 
 # Public Api
 
