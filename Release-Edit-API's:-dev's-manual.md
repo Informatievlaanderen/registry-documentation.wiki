@@ -89,7 +89,6 @@ After producer is caught up
 # Parcel part 2
 
 - Start BackOffice API, check load balancer healthy status.
-- Toggle off the commandhandling in `Consumer.Address`.
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
   - Set Position to start migration (see projectionstates of legacy projections).
 - The address consumer needs to run before migration.
