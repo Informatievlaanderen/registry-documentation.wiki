@@ -26,9 +26,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Can we do this before freeze?
 - Once CRAB is frozen (read-only), active addresses linked to Parcel should all get a bump in CRAB and importers should first process these changes before continueing.
 - Producer needs a clean existing Kafka topics `parcel`, `parcel.migration` and `parcel.snapshot.oslo` to put messages on.
-- Before migration GRAR-3581 needs to be fixed. 
-  - Run the importer with `until` timestamp from last import with the selected keys (FileBased).
-  - The generated files should be processed by the `FixGrar3581` console.
 
 # Postal
 
@@ -91,11 +88,11 @@ After producer is caught up
 
 # Parcel part 2
 
+- Start BackOffice API, check load balancer healthy status.
 - Toggle off the commandhandling in `Consumer.Address`.
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
   - Set Position to start migration (see projectionstates of legacy projections).
 - The address consumer needs to run before migration.
-- Start BackOffice API, check load balancer healthy status.
 - Run migration.
 - After migration complete toggle on the commandhandling in `Consumer.Address`.
 
