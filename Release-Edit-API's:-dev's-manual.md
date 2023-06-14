@@ -7,7 +7,7 @@
 Assuming CRAB has been disabled we can take the following steps in order.
 
 # Database
-- Set in Read only mode.
+- Set in Read only mode, shut down services & tasks who execute edit operations in old production.
 - Take snapshot/backup of current state.
 - Copy to new environment.
 - Restore and link user.
