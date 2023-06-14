@@ -122,3 +122,6 @@ After producer is caught up
 
 # Maintenance
 - Enable maintenance
+
+# Site
+- Enable producers/consumers on the website (`-content` repo)
