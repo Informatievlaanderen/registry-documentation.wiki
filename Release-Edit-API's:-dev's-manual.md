@@ -50,7 +50,8 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Consumer needs to run first, which create the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Migrate the existing streetnames to their new aggregate.
-- Scale up projections temporarily.
+- Enable read api.
+- Scale up projections temporarily + produce snapshot.
 - Disable consumer.
 - Setup KSQL.
 
@@ -84,6 +85,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start migration.
 - Monitor resources during migration in ddog (infrastructure -> containers -> migrator)
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
+- Enable read api.
 - Start consumers and snapshot producers.
 - Change WMS/WFS views to use latest projections.
 - Setup KSQL.
@@ -100,6 +102,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start consumer.
 - Start projections
   - Set Position to start migration (see projectionstates of legacy projections).
+- Enable read api.
 - Start producer snapshot oslo
   - Set Position to start migration (see projectionstates of legacy projections).
 
