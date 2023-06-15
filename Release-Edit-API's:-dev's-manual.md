@@ -77,14 +77,14 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Building
 
 - Producer needs a clean existing Kafka topic `building-buildingunit`, `building-buildingunit.migration`, `building.snapshot.oslo`, `buildingunit.snapshot.oslo` to put messages on.
-- Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
+- Start migration producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
   - Set Position to start migration (see projectionstates of legacy projections).
 - Start BackOffice API, check load balancer healthy status.
 - The address `detailsv2` projection needs to be up to date.
 - Start migration.
 - Monitor resources during migration in ddog (infrastructure -> containers -> migrator)
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
-- Start consumer and snapshot producers.
+- Start consumers and snapshot producers.
 - Change WMS/WFS views to use latest projections.
 - Setup KSQL.
 
