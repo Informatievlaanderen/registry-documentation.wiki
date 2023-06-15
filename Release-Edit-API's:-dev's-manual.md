@@ -112,21 +112,21 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # Right Before Go Live
 
-# Scaling
+## Scaling
 - Scale down Consumer, Projections, BackOfficeProjections, ...
 
-# Ticketing service
+## Ticketing service
 - Clear the acc ticketing data.
 - Migrate uncompleted tickets, check with WR
 
-# Config
+## Config
 - change url's to production url's
 
-# Testbestand / Downloadbestand
+## Testbestand / Downloadbestand
 - Enable
 
-# Maintenance
+## Maintenance
 - Enable maintenance
 
-# Site
+## Site
 - Enable producers/consumers on the website (`-content` repo)
