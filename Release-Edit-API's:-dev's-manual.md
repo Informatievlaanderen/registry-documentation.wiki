@@ -7,7 +7,8 @@
 Assuming CRAB has been disabled we can take the following steps in order.
 
 # Database
-- Shut down services & tasks who execute edit operations in old production.
+- Shut down import services and wait till projections are up to date.
+- Shut down all services & tasks who execute edit operations in old production.
 - Set in Read only mode.
 - Take snapshot/backup of current state.
 - Copy to new environment.
@@ -63,7 +64,10 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start BackOffice API, check load balancer healthy status.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 
-After producer is caught up
+### After migration
+- Only start the `detailsv2` projection.
+
+### After `detailsv2 projections` is caught up
 - First start the projections, then shutdown service (task count = 0 & wait task = `stopped`), set Projection states to last legacy projection position.
   `snapshot producer`, `v2 in legacy`, `v2 in extract`, `wfs & wms`
 - Scale up projections temporarily.
