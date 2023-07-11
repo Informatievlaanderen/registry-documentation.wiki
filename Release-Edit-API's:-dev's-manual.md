@@ -83,7 +83,8 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start BackOffice API, check load balancer healthy status.
 - The address `detailsv2` projection needs to be up to date.
 - Start migration.
-- Monitor resources during migration in ddog (infrastructure -> containers -> migrator)
+- Monitor resources during migration in ddog (infrastructure -> containers -> migrator).
+- After migration, the projection within the migrator needs to run, BUT stays running, so manual check if it's completed and stop task.
 - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - Enable read api.
 - Start consumers and snapshot producers.
