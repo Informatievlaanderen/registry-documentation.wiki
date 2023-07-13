@@ -5,10 +5,10 @@
 - Clear Cache from new environment.
 
 ## Config (taskdef)
-- change environment to prd/production.
-- change url's without `.prd` (also in terraform). <!-- https://bitbucket.org/vlaamseoverheid/aws-vbr-environment/pull-requests/338 && https://bitbucket.org/vlaamseoverheid/aws-vbr-environment/pull-requests/371 -->
-- remove consumer suffixes for testruns.
-- point ACM/IDM to production.
+- Change environment to prd/production.
+- Change url's without `.prd` (also in terraform). <!-- https://bitbucket.org/vlaamseoverheid/aws-vbr-environment/pull-requests/338 && https://bitbucket.org/vlaamseoverheid/aws-vbr-environment/pull-requests/371 -->
+- Remove consumer suffixes for testruns.
+- Point ACM/IDM to production.
 
 Assuming CRAB has been disabled we can take the following steps in order.
 
@@ -22,6 +22,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # Copy API keys
 - Copy the keys from old prd to new, make sure to adjust plan id's.
+- In API key repo, enable new prd.
 
 # Logging
 - Consider setting log level to information for the migrators/consumers during the migration period.
