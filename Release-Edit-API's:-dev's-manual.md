@@ -117,7 +117,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Testbestand / Downloadbestand
 - Configure scheduled task to use new url's for `adreskoppelingen`.
 - Configure scheduled task to use new filename `[DATE]-Downloadbestand-Gebouwen-Adressenregister`.
-- Setup KSQL.
+- Setup KSQL + connectors.
 
 # Right Before Go Live
 
