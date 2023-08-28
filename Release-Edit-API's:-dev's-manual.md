@@ -49,7 +49,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Only start producer, not snapshot producer.
 - Start producer so it already can fill up the messages, but only start `StreetNameRegistry.Producer.ProducerMigrateProjections`.
   - Stop producer service
-  - Set Position to start migration (see projectionstates of legacy projections) (in SQL).
+  - Set Position to start migration `StreetNameRegistryProducer.ProjectionStates` (see projectionstates of legacy projections) (in SQL).
   - Start producer service
 - Start BackOffice API, check load balancer healthy status.
 - Consumer needs to run first, which create the new aggregates.
@@ -71,7 +71,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Disable projection service
 - Only start producer, not snapshot producer.
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
-  - Set Position to start migration (see projectionstates of legacy projections).
+  - Set Position to start migration in `AddressRegistryProducer.ProjectionStates` (see projectionstates of legacy projections).
 - Consumer needs to run first, which creates the new aggregates.
 - Start BackOffice API, check load balancer healthy status.
 - Turn off projections (enabling after aggregates are migrated increases performance).
