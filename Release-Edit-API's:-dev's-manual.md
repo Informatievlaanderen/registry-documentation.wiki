@@ -43,7 +43,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # StreetName
 
-- Producer needs a clean existing Kafka topic `streetname`, `streetname.snapshot.oslo` to put messages on.
+- Producer needs a clean existing Kafka topic `streetname`, `streetname.snapshot.oslo`, `streetname.migration` to put messages on.
 - Set Consumer, Projections, BackOfficeProjections to higher cpu/memory.
 - Disable projection service
 - Only start producer, not snapshot producer.
@@ -71,8 +71,14 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Disable projection service
 - Only start producer, not snapshot producer.
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
+  - Stop producer
   - Set Position to start migration in `AddressRegistryProducer.ProjectionStates` (see projectionstates of legacy projections).
+  - Start producer
 - Consumer needs to run first, which creates the new aggregates.
+  - Start consumer to create migrations
+  - Stop consumer service
+  - Set position to start migration (see projectionstates of legacy projections) (in AddressConsumer.ProjectionStates).
+  - Start consumer service
 - Start BackOffice API, check load balancer healthy status.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 
