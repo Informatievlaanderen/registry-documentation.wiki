@@ -45,6 +45,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 - Producer needs a clean existing Kafka topic `streetname`, `streetname.snapshot.oslo` to put messages on.
 - Set Consumer, Projections, BackOfficeProjections to higher cpu/memory.
+- Disable projection service
 - Only start producer, not snapshot producer.
 - Start producer so it already can fill up the messages, but only start `StreetNameRegistry.Producer.ProducerMigrateProjections`.
   - Stop producer service
@@ -67,6 +68,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 # Address
 
 - Producer needs a clean existing Kafka topic `address`, `address.migration`, `address.snapshot.oslo` to put messages on.
+- Disable projection service
 - Only start producer, not snapshot producer.
 - Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
   - Set Position to start migration (see projectionstates of legacy projections).
