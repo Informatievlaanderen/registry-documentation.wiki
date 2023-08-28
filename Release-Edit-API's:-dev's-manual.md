@@ -113,10 +113,10 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 - Producer needs a clean existing Kafka topics `parcel`, `parcel.migration` and `parcel.snapshot.oslo` to put messages on.
 - Start BackOffice API, check load balancer healthy status.
-- Start producer so it already can fill up the messages, but only start `ParcelRegistry.Producer.ProducerMigrateProjections`. [POST]
-  - Stop producer
+- Start producer so it already can fill up the messages, but only start `ParcelRegistry.Producer.ProducerMigrateProjections`. Do this by performing the CURL requests found in the Doorlooptijd Confluence page.
+  - After performing the CURL requests, stop the producer.
   - Set Position to start migration (see projectionstates of legacy projections).
-  - Start producer
+  - Start the producer again.
 - Export/Import all CRAB parcel-adres relations. First export all relations via a CSV export through SSMS > database > Tasks > Export Data. Use the query mentioned in the Doorlooptijd Confluence page. Then import the CSV data in the parcel-registry-events database to a new table `[ParcelRegistryMigration].[CrabAddresses]`. The columns should be `[CaPaKey] [nvarchar](50) NOT NULL, [huisNummerId] [int] NOT NULL, [subAdresId] [int] NULL`. The import and table creation can be done through the Import flat file wizard. The `[ParcelRegistryMigration]` schema should be created in advance.
 - Download GRB ADP
   - https://download.vlaanderen.be/product/1-grbgis > GRB Adp (administratief  perceel) > geen versnijding > GML > recenste versie
