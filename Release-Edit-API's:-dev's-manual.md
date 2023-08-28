@@ -57,7 +57,8 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Set position to start migration (see projectionstates of legacy projections) (in StreetNameRegistryConsumer.ProjectionStates).
   - Start consumer service
 - Turn off projections (enabling after aggregates are migrated increases performance).
-- Check if consumer is done (conlfuent municipality topic) then migrate the existing streetnames to their new aggregate.
+- Check if consumer is done (conlfuent municipality topic) & consumer projections are up to date (596 records in tabel StreetNameRegistryConsumer.MunicipalityConsumer)
+- Migrate the existing streetnames to their new aggregate.
 - Enable read api.
 - Scale up projections temporarily + produce snapshot.
 - Disable consumer.
