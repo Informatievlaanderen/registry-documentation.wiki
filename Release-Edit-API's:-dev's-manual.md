@@ -81,6 +81,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Start consumer service
 - Start BackOffice API, check load balancer healthy status.
 - Turn off projections (enabling after aggregates are migrated increases performance).
+- Start migrate
 
 ### After migration
 - Only start the `detailsv2` projection.
