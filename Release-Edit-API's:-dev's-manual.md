@@ -53,7 +53,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start BackOffice API, check load balancer healthy status.
 - Consumer needs to run first, which create the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
-- Check if consumer is done (conlfuent) then migrate the existing streetnames to their new aggregate.
+- Check if consumer is done (conlfuent municipality topic) then migrate the existing streetnames to their new aggregate.
 - Enable read api.
 - Scale up projections temporarily + produce snapshot.
 - Disable consumer.
