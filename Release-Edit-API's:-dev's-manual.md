@@ -47,7 +47,9 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Set Consumer, Projections, BackOfficeProjections to higher cpu/memory.
 - Only start producer, not snapshot producer.
 - Start producer so it already can fill up the messages, but only start `StreetNameRegistry.Producer.ProducerMigrateProjections`.
-  - Set Position to start migration (see projectionstates of legacy projections).
+  - Stop producer service
+  - Set Position to start migration (see projectionstates of legacy projections) (in SQL).
+  - Start producer service
 - Start BackOffice API, check load balancer healthy status.
 - Consumer needs to run first, which create the new aggregates.
 - Turn off projections (enabling after aggregates are migrated increases performance).
