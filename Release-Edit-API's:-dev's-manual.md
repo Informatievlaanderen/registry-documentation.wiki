@@ -84,7 +84,9 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start migrate
 
 ### After migration
-- Only start the `detailsv2` projection.
+- Start projections service
+- Only start the `detailsv2` projection. (curl)
+- Stop projections Service
 
 ### After `detailsv2 projections` is caught up
 - First start the projections, then shutdown service (task count = 0 & wait task = `stopped`), set Projection states to last legacy projection position.
