@@ -65,6 +65,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - (Scale up) and start projections (All) + produce snapshot (All) (start up via curl).
 - Stop projections
 - Set position of `StreetNameDetailProjectionsV2`, `StreetNameListProjectionsV2`, `StreetNameNameProjectionsV2`, `StreetNameExtractProjectionsV2`
+- Start projections
 - Disable consumer.
 - Setup KSQL.
 
