@@ -61,7 +61,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Check if consumer is done (conlfuent municipality topic) & consumer projections are up to date (596 records in tabel StreetNameRegistryConsumer.MunicipalityConsumer)
 - Migrate the existing streetnames to their new aggregate.
 - Enable read api.
-- (Scale up) and start projections + produce snapshot (start up via curl).
+- (Scale up) and start projections (All) + produce snapshot (All) (start up via curl).
 - Disable consumer.
 - Setup KSQL.
 
