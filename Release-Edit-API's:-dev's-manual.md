@@ -87,6 +87,8 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start projections service
 - Only start the `detailsv2` projection. (curl)
 - Stop projections Service
+- Set position `AddressDetailV2` in `[AddressRegistryLegacy].[ProjectionStates]`
+- Start projections service again
 
 ### After `detailsv2 projections` is caught up
 - First start the projections, then shutdown service (task count = 0 & wait task = `stopped`), set Projection states to last legacy projection position.
