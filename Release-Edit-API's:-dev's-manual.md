@@ -140,6 +140,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Enable read api.
 - Start producer snapshot oslo
   - Set Position to start migration (see projectionstates of legacy projections).
+- Enable importer once consumer is caught up.
 
 # Public Api
 
