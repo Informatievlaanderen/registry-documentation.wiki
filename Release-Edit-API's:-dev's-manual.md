@@ -95,8 +95,9 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start projections service again
 
 ### After `detailsv2 projections` is caught up
-- First start the projections, then shutdown service (task count = 0 & wait task = `stopped`), set Projection states to last legacy projection position.
+- First start ALL the projections and snapshot (curl), then shutdown the services (task count = 0 & wait task = `stopped`), set Projection states to last legacy projection position.
   `snapshot producer`, `v2 in legacy`, `v2 in extract`, `wfs & wms`
+- Start services again
 - Scale up projections temporarily.
 - Change WFS/WMS views to use latest projections.
 - Setup KSQL.
