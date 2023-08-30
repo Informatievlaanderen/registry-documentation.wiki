@@ -95,6 +95,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start projections service again
 
 ### After `detailsv2 projections` is caught up
+- Start read api
 - First start ALL the projections and snapshot (curl), then shutdown the services (task count = 0 & wait task = `stopped`), set Projection states to last legacy projection position.
   `snapshot producer`, `v2 in legacy`, `v2 in extract`, `wfs & wms`
 - Start services again
