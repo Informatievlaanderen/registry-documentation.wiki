@@ -42,15 +42,15 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start producers.
 - Setup KSQL.
 
-# StreetName
+# # StreetName
 
 - Producer needs a clean existing Kafka topic `streetname`, `streetname.snapshot.oslo`, `streetname.migration` to put messages on.
 - Set Consumer, Projections, BackOfficeProjections to higher cpu/memory.
 - Disable projection service
 - Only start producer, not snapshot producer.
-- Start producer so it already can fill up the messages, but only start `StreetNameRegistry.Producer.ProducerMigrateProjections`.
+- Start producer so it already can fill up the messages, but only start `StreetNameRegistry.Producer.ProducerMigrateProjections` (curl).
   - Stop producer service
-  - Set Position to start migration `StreetNameRegistryProducer.ProjectionStates` (see projectionstates of legacy projections) (in SQL).
+  - Set Position to start migration `StreetNameRegistryProducer.ProjectionStates` (see projectionstates of legacy projections in SQL).
   - Start producer service
 - Start BackOffice API, check load balancer healthy status.
 - Consumer needs to run first, which create the new aggregates.
@@ -61,11 +61,13 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Check if consumer is done (conlfuent municipality topic) & consumer projections are up to date (596 records in tabel StreetNameRegistryConsumer.MunicipalityConsumer)
 - Migrate the existing streetnames to their new aggregate.
+
+### After migration
 - Enable read api.
 - Start projections
 - ((Scale up) and start projections (All) + produce snapshot (All) (start up via curl)) + backoffice projections (start service)
 - Stop projections
-- Set position of `StreetNameDetailProjectionsV2`, `StreetNameListProjectionsV2`, `StreetNameNameProjectionsV2`, `StreetNameExtractProjectionsV2`, `ProducerSnapshotOslo`
+- Set position of `StreetNameDetailProjectionsV2`, `StreetNameListProjectionsV2`, `StreetNameNameProjectionsV2`, `StreetNameExtractProjectionsV2`, `ProducerSnapshotOslo`, `wfs & wms`
 - Start projections
 - Disable consumer.
 - Setup KSQL.
@@ -75,10 +77,10 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Producer needs a clean existing Kafka topic `address`, `address.migration`, `address.snapshot.oslo` to put messages on.
 - Disable projection service
 - Only start producer, not snapshot producer.
-- Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections`.
-  - Stop producer
-  - Set Position to start migration in `AddressRegistryProducer.ProjectionStates` (see projectionstates of legacy projections).
-  - Start producer
+- Start producer so it already can fill up the messages, but only start `AddressRegistry.Producer.ProducerMigrateProjections` (curl).
+  - Stop producer service
+  - Set Position to start migration in `AddressRegistryProducer.ProjectionStates` (see projectionstates of legacy projections in SQL).
+  - Start producer service
 - Consumer needs to run first, which creates the new aggregates.
   - Start consumer to create migrations
   - Stop consumer service
@@ -92,7 +94,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start projections service
 - Only start the `detailsv2` projection. (curl)
 - Stop projections Service
-- Set position `AddressDetailV2` in `[AddressRegistryLegacy].[ProjectionStates]`
+- Set position `AddressDetailV2`
 - Start projections service again
 
 ### After `detailsv2 projections` is caught up
