@@ -42,7 +42,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start producers.
 - Setup KSQL.
 
-# # StreetName
+# StreetName
 
 - Producer needs a clean existing Kafka topic `streetname`, `streetname.snapshot.oslo`, `streetname.migration` to put messages on.
 - Set Consumer, Projections, BackOfficeProjections to higher cpu/memory.
