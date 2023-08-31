@@ -14,6 +14,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # Database
 - Shut down import services and wait till projections are up to date.
+- Stop projections concerning v1.
 - Shut down all services & tasks who execute edit operations in old production.
 - Set in Read only mode.
 - Take snapshot/backup of current state.
