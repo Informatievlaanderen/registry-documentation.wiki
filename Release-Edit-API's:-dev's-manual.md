@@ -122,11 +122,13 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # Parcel
 
-- Producer needs a clean existing Kafka topics `parcel`, `parcel.migration` and `parcel.snapshot.oslo` to put messages on.
-- Start BackOffice API, check load balancer healthy status.
-- Start producer so it already can fill up the messages, but only start `ParcelRegistry.Producer.ProducerMigrateProjections`. Do this by performing the CURL requests found in the Doorlooptijd Confluence page.
-  - After performing the CURL requests, stop the producer.
-  - Set Position to start migration (see projectionstates of legacy projections).
+- Create clean Kafka topics `parcel`, `parcel.migration` and `parcel.snapshot.oslo`.
+- Start the BackOffice API and check the load balancer health status.
+- Start the Producer so it can already produce messages, but only start `ParcelRegistry.Producer.ProducerMigrateProjections`. Do this by performing the CURL requests found in the Doorlooptijd Confluence page.
+  - Enable the Producer service.
+  - Perform the CURL request. This should cause an error in the Producer service.
+  - After performing the CURL requests and seeing the error in the logs, stop the producer.
+  - Set the Position to start migration (see ProjectionStates of the legacy projections, should be the position of an event before migration).
   - Start the producer again.
 - Export/Import all CRAB parcel-adres relations. First export all relations via a CSV export through SSMS > database > Tasks > Export Data. Use the query mentioned in the Doorlooptijd Confluence page. Then import the CSV data in the `parcel-registry-events` database to a new table `[ParcelRegistryMigration].[CrabAddresses]`. The columns should be `[terreinObjectId] int NOT NULL, [CaPaKey] [nvarchar](50) NOT NULL, [huisNummerId] [int] NOT NULL, [subAdresId] [int] NULL`. The import and table creation can be done through the Import flat file wizard. The `[ParcelRegistryMigration]` schema should be created in advance.
 - Download GRB ADP
@@ -134,14 +136,17 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Upload GML in S3 > basisregisters-prd-building-grb-uploads > parcelmigration > parcelsfulldownload.xml
 - Before starting migration, the address `detailsv2` projection (address registry) needs to be up to date.
 - Run migration.
-- Insert record in Importer.Grb to set the date `TO`. So the importer knows where to start next run from.
-- Start consumer.
-- Start projections
-  - Set Position to start migration (see projectionstates of legacy projections).
-- Enable read api.
-- Start producer snapshot oslo
-  - Set Position to start migration (see projectionstates of legacy projections).
-- Enable importer once consumer is caught up.
+- Insert a record in `GrbImporter.RunHistory` and set the `ToDate` to the date of the downloaded GRB ADP file. THhs way the importer knows where to start next run from. The from date can be any date in the past (e.g. 01-01-1970).
+- Start the Consumer.
+- Start the Projections. Follow the same process as starting the Producer (see above). Set the position (before, but close) to the start of the migration events, see ProjectionStates of the legacy projections. The position should be set for:   
+  - `[parcel-registry].[ParcelRegistryLegacy].[ProjectionStates]`:
+    - `ParcelRegistry.Projections.Legacy.ParcelDetailV2.ParcelDetailV2Projections`
+  - `[parcel-registry].[ParcelRegistryExtract].[ProjectionStates]`
+    - `ParcelRegistry.Projections.Extract.ParcelExtract.ParcelExtractV2Projections`
+    - `ParcelRegistry.Projections.Extract.ParcelLinkExtract.ParcelLinkExtractProjections`
+- Enable the Read API.
+- Start producer snapshot oslo. Follow the same process as starting the Producer (see above).
+- Enable the GRB Importer once the Consumer is caught up.
 
 # Public Api
 
