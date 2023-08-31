@@ -127,11 +127,11 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - After performing the CURL requests, stop the producer.
   - Set Position to start migration (see projectionstates of legacy projections).
   - Start the producer again.
-- Export/Import all CRAB parcel-adres relations. First export all relations via a CSV export through SSMS > database > Tasks > Export Data. Use the query mentioned in the Doorlooptijd Confluence page. Then import the CSV data in the parcel-registry-events database to a new table `[ParcelRegistryMigration].[CrabAddresses]`. The columns should be `[CaPaKey] [nvarchar](50) NOT NULL, [huisNummerId] [int] NOT NULL, [subAdresId] [int] NULL`. The import and table creation can be done through the Import flat file wizard. The `[ParcelRegistryMigration]` schema should be created in advance.
+- Export/Import all CRAB parcel-adres relations. First export all relations via a CSV export through SSMS > database > Tasks > Export Data. Use the query mentioned in the Doorlooptijd Confluence page. Then import the CSV data in the `parcel-registry-events` database to a new table `[ParcelRegistryMigration].[CrabAddresses]`. The columns should be `[terreinObjectId] int NOT NULL, [CaPaKey] [nvarchar](50) NOT NULL, [huisNummerId] [int] NOT NULL, [subAdresId] [int] NULL`. The import and table creation can be done through the Import flat file wizard. The `[ParcelRegistryMigration]` schema should be created in advance.
 - Download GRB ADP
   - https://download.vlaanderen.be/product/1-grbgis > GRB Adp (administratief  perceel) > geen versnijding > GML > recenste versie
   - Upload GML in S3 > basisregisters-prd-building-grb-uploads > parcelmigration > parcelsfulldownload.xml
-- The address `detailsv2` projection needs to be up to date.
+- Before starting migration, the address `detailsv2` projection (address registry) needs to be up to date.
 - Run migration.
 - Insert record in Importer.Grb to set the date `TO`. So the importer knows where to start next run from.
 - Start consumer.
