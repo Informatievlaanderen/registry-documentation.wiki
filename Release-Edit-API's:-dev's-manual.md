@@ -119,7 +119,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start consumers
 - Start projections
  - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
-- Wait till consumers are caught up.
+- Wait till consumers are caught up. (be sure address & parcel have produced all events)
 - Enable read api.
 - Start snapshot producers.
 - Change WMS/WFS views to use latest projections.
@@ -149,6 +149,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - `[parcel-registry].[ParcelRegistryExtract].[ProjectionStates]`
     - `ParcelRegistry.Projections.Extract.ParcelExtract.ParcelExtractV2Projections`
     - `ParcelRegistry.Projections.Extract.ParcelLinkExtract.ParcelLinkExtractProjections`
+- Wait till consumers are caught up. (be sure address has produced all events)
 - Enable the Read API.
 - Start producer snapshot oslo. Follow the same process as starting the Producer (see above).
 - Enable the GRB Importer once the Consumer is caught up.
