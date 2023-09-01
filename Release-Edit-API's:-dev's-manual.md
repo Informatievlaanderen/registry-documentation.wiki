@@ -117,10 +117,11 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Monitor resources during migration in ddog (infrastructure -> containers -> migrator).
 - After migration, the projection within the migrator needs to run, BUT stays running, so manual check if it's completed and stop task.
 - Start consumers
+- Start projections
+ - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
 - Wait till consumers are caught up.
 - Enable read api.
-- Start projections
-- Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
+- Start snapshot producers.
 - Change WMS/WFS views to use latest projections.
 - Setup KSQL.
 
