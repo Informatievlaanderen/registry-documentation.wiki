@@ -149,6 +149,9 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - `[parcel-registry].[ParcelRegistryExtract].[ProjectionStates]`
     - `ParcelRegistry.Projections.Extract.ParcelExtract.ParcelExtractV2Projections`
     - `ParcelRegistry.Projections.Extract.ParcelLinkExtract.ParcelLinkExtractProjections`
+  - `[parcel-registry].[Redis].[ProjectionStates]`: 
+    - `ParcelRegistry.Projections.LastChangedList.LastChangedListProjections`
+  - Truncate table Redis.LastChangedList
 - Wait till consumers are caught up. (be sure address has produced all events)
 - Enable the Read API.
 - Start producer snapshot oslo. Follow the same process as starting the Producer (see above).
