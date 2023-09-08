@@ -157,6 +157,13 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start producer snapshot oslo. Follow the same process as starting the Producer (see above).
 - Enable the GRB Importer once the Consumer is caught up.
 
+# Road
+- Ensure all required changes are in the application-definitions branch `rr-migration-acc-to-prd`
+   - Kafka topic group affixes should be the same as in prd
+- Merge branch `rr-migration-acc-to-prd` to main
+- Wait for components to finish migration: Database, Ticketing, S3
+- Start services
+
 # Public Api
 
 - Enable edit toggles.
