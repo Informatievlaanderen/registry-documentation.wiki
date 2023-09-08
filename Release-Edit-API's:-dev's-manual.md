@@ -161,6 +161,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Ensure all required changes are in the application-definitions branch `rr-migration-acc-to-prd`
    - Kafka topic group affixes should be the same as in prd
 - Merge branch `rr-migration-acc-to-prd` to main
+- Wait for all services in PRD to be stopped
 - Wait for components to finish migration: Database, Ticketing, S3
 - Start services
 
