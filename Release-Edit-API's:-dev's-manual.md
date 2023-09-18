@@ -103,7 +103,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   `snapshot producer`, `v2 in legacy`, `v2 in extract`, `wfs & wms`
 - Start services again
 - Scale up projections temporarily.
-- Change WFS/WMS views to use latest projections.
+- Change WFS views. (PR TBD - merge + deploy)
 - Setup KSQL.
 
 # Building
