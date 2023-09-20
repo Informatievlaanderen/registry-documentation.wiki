@@ -181,7 +181,17 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 ## Ticketing service
 - Clear the acc ticketing data.
-- Migrate uncompleted tickets, check with WR
+
+## Migrate uncompleted tickets, check with WR
+- Stop the servie `basisregisters-microservices-ticketing` in prd old and prd new
+- Connect to the ticketing db in prd old
+- Expand till you see the ticket table
+- Right click and export to csv
+- connect to the ticketing db in prd new
+- Create table ticket if needed 
+  - Create a create table script from the old prd ticket table and execute on the new prd db
+- Right click import on the table
+- Import the csv
 
 ## Config
 - change url's to production url's
