@@ -192,6 +192,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Create a create table script from the old prd ticket table and execute on the new prd db
 - Right click import on the table
 - Import the csv
+- Start the ticketing service
 
 ## Config
 - change url's to production url's
