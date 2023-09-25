@@ -3,6 +3,7 @@
 - Disable all scheduled tasks in new environment.
 - Clear kafka topics
 - Clear Cache from new environment.
+- Clear s3 buckets (GRB, extract)
 
 ## Config (taskdef)
 - Change environment to prd/production.
