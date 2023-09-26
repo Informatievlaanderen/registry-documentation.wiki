@@ -204,6 +204,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 ## Maintenance
 - Enable maintenance
+- Consider [rebuilding indexes](https://github.com/Informatievlaanderen/automatic-maintenance/blob/main/src/sql-server/rebuild-indexes/rebuild.sql) after all data is up to date (migration + projections)
 
 ## Site
 - Enable producers/consumers on the website (`-content` repo)
