@@ -70,7 +70,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Stop projections
 - Set position of `StreetNameDetailProjectionsV2`, `StreetNameListProjectionsV2`, `StreetNameNameProjectionsV2`, `StreetNameExtractProjectionsV2`, `ProducerSnapshotOslo`, `wfs & wms`
 - Start projections
-- Disable consumer.
 - Setup KSQL.
 
 # Address
