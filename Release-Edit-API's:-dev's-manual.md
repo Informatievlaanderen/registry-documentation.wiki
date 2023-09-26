@@ -53,12 +53,12 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Stop producer service
   - Set Position to start migration `StreetNameRegistryProducer.ProjectionStates` (see projectionstates of legacy projections in SQL).
   - Start producer service
-- Start BackOffice API, check load balancer healthy status.
 - Consumer needs to run first, which create the new aggregates.
   - Start consumer to create migrations
   - Stop consumer service
   - Set position to start migration (see projectionstates of legacy projections) (in StreetNameRegistryConsumer.ProjectionStates).
   - Start consumer service
+- Start BackOffice API, check load balancer healthy status.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Check if consumer is done (conlfuent municipality topic) & consumer projections are up to date (596 records in tabel StreetNameRegistryConsumer.MunicipalityConsumer)
 - Migrate the existing streetnames to their new aggregate.
