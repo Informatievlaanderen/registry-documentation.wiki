@@ -60,7 +60,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Start consumer service
 - Start BackOffice API, check load balancer healthy status.
 - Turn off projections (enabling after aggregates are migrated increases performance).
-- Check if consumer is done (conlfuent municipality topic) & consumer projections are up to date (596 records in tabel StreetNameRegistryConsumer.MunicipalityConsumer)
+- Check if consumer is done (confluent municipality topic) & consumer projections are up to date (596 records in tabel StreetNameRegistryConsumer.MunicipalityConsumer)
 - Migrate the existing streetnames to their new aggregate.
 
 ### After migration
@@ -88,6 +88,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Start consumer service
 - Start BackOffice API, check load balancer healthy status.
 - Turn off projections (enabling after aggregates are migrated increases performance).
+- Check if consumer is done (confluent streetname topic)
 - Start migrate
 
 ### After migration
