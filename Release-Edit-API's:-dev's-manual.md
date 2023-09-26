@@ -81,7 +81,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Stop producer service
   - Set Position to start migration in `AddressRegistryProducer.ProjectionStates` (see projectionstates of legacy projections in SQL).
   - Start producer service
-- Consumer needs to run first, which creates the new aggregates.
+- Consumer (address-registry-consumer, not the read!) needs to run first, which creates the new aggregates.
   - Start consumer to create migrations
   - Stop consumer service
   - Set position to start migration (see projectionstates of legacy projections) (in AddressConsumer.ProjectionStates).
@@ -91,6 +91,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Start migrate
 
 ### After migration
+- Start Read consumers (streetname, municipality)
 - Start projections service
 - Only start the `detailsv2` projection. (curl)
 - Stop projections Service
