@@ -88,7 +88,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Start consumer service
 - Start BackOffice API, check load balancer healthy status.
 - Turn off projections (enabling after aggregates are migrated increases performance).
-- Check if consumer is done (confluent streetname topic) AND projectionstate of `AddressRegistryConsumer.ProjectionStates` equals max position in store.
+- Check if streetname has done producing (migration topic) AND consumer is done (confluent streetname topic) AND projectionstate of `AddressRegistryConsumer.ProjectionStates` equals max position in store.
 - Start migrate
 
 ### After migration
