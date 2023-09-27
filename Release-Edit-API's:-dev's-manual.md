@@ -183,7 +183,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 # Public Api
 
-- Enable edit toggles.
+- Deploy new version if needed.
 
 # Testbestand / Downloadbestand
 - Configure scheduled task to use new url's for `adreskoppelingen`.
