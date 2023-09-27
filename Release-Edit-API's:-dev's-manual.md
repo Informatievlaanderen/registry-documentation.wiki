@@ -1,9 +1,9 @@
 # The Day Before
 - Put all services to count 0 in new environment.
 - Disable all scheduled tasks in new environment.
-- Clear kafka topics
+- Clear kafka topics + ksql + connectors + schemas.
 - Clear Cache from new environment.
-- Clear s3 buckets (GRB, extract)
+- Clear s3 buckets (GRB, extract).
 
 ## Config (taskdef)
 - Change environment to prd/production.
