@@ -146,6 +146,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - After performing the CURL requests and seeing the error in the logs, stop the producer.
   - Set the Position to start migration (see ProjectionStates of the legacy projections, should be the position of an event before migration).
   - Start the producer again.
+  - **Monitor the producer every now and then**. During the general repetition it had to be restarted a couple of times after database time-outs.
 - Export/Import all CRAB parcel-adres relations. First export all relations via a CSV export through SSMS > database > Tasks > Export Data. Use the query mentioned in the Doorlooptijd Confluence page. Then import the CSV data in the `parcel-registry-events` database to a new table `[ParcelRegistryMigration].[CrabAddresses]`. The columns should be `[terreinObjectId] int NOT NULL, [CaPaKey] [nvarchar](50) NOT NULL, [huisNummerId] [int] NOT NULL, [subAdresId] [int] NULL`. The import and table creation can be done through the Import flat file wizard. The `[ParcelRegistryMigration]` schema should be created in advance.
 - Download GRB ADP
   - https://download.vlaanderen.be/product/1-grbgis > GRB Adp (administratief  perceel) > geen versnijding > GML > recenste versie
