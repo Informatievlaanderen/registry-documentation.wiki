@@ -105,6 +105,10 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - First start ALL the projections and snapshot (curl), then shutdown the services (task count = 0 & wait task = `stopped`), set Projection states to last legacy projection position.
   `snapshot producer`, `v2 in legacy`, `v2 in extract`, `wfs & wms`
 - Start services again
+- Start projections-backoffice (create tables)
+  - Stop projections-backoffice (wait till stopped)
+  - Set position in projection state
+  - Start Service again
 - Scale up projections temporarily.
 - Change WFS views. ([PR](https://github.com/Informatievlaanderen/address-registry/pull/1105) - merge + deploy)
 - Setup KSQL.
@@ -125,6 +129,10 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Wait till consumers are caught up. (be sure address & parcel have produced all events)
 - Enable read api.
 - Start snapshot producers.
+- Start projections-backoffice (create tables)
+  - Stop projections-backoffice (wait till stopped)
+  - Set position in projection state
+  - Start Service again
 - Change WMS/WFS views to use latest projections.
 - Setup KSQL.
 
@@ -159,6 +167,10 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Wait till consumers are caught up. (be sure address has produced all events)
 - Enable the Read API.
 - Start producer snapshot oslo. Follow the same process as starting the Producer (see above).
+- Start projections-backoffice (create tables)
+  - Stop projections-backoffice (wait till stopped)
+  - Set position in projection state
+  - Start Service again
 - Enable the GRB Importer once the Consumer is caught up.
 
 # Road
