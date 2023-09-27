@@ -90,6 +90,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Turn off projections (enabling after aggregates are migrated increases performance).
 - Check if streetname has done producing (migration topic) AND consumer is done (confluent streetname topic) AND projectionstate of `AddressRegistryConsumer.ProjectionStates` equals max position in store.
 - Start migrate
+- If migrator stops check logs for errors and `[AddressRegistryMigration].[RetryProcessedIds]` to see if all are completed.
 
 ### After migration
 - Start Read consumers (streetname, municipality)
