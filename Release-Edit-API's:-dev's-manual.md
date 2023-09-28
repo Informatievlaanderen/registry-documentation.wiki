@@ -125,8 +125,8 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - After migration, the projection within the migrator needs to run, BUT stays running, so manual check if it's completed and stop task.
 - Start consumers
 - Start projections
- - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
- - Truncate table `[Redis].[LastChangedList]` (there was no caching before)
+  - Projections (legacy-syndication) have a big `ALTER COLUMN` statement. May want to execute it separately.
+  - Truncate table `[Redis].[LastChangedList]` (there was no caching before)
 - Wait till consumers are caught up. (be sure address & parcel have produced all events)
 - Enable read api.
 - Start snapshot producers.
