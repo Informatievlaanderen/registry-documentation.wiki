@@ -134,7 +134,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Stop projections-backoffice (wait till stopped)
   - Set position in projection state
   - Start Service again
-- Change WMS/WFS views to use latest projections.
 - Setup KSQL.
 
 # Parcel
