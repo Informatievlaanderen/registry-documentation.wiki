@@ -167,6 +167,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - Truncate table `Redis.LastChangedList`
 - Wait till consumers are caught up. (be sure address has produced all events)
 - Enable the Read API.
+- Enable cache after producer has finished.
 - Start producer snapshot oslo. Follow the same process as starting the Producer (see above).
 - Start projections-backoffice (create tables)
   - Stop projections-backoffice (wait till stopped)
