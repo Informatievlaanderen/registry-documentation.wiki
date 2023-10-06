@@ -165,6 +165,7 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - `[parcel-registry].[Redis].[ProjectionStates]`: 
     - `ParcelRegistry.Projections.LastChangedList.LastChangedListProjections`
   - Truncate table `Redis.LastChangedList`
+- Once the projections are finished, compare the parcel v1 and v2 details tables, see query in Doorlooptijd Confluence page. The list of not migrated parcel CapaKey's should be passed to business.
 - Wait till consumers are caught up. (be sure address has produced all events)
 - Enable the Read API.
 - Enable cache after producer has finished.
