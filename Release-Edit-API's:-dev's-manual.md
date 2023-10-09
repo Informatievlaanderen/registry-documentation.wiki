@@ -152,11 +152,11 @@ Assuming CRAB has been disabled we can take the following steps in order.
   - https://download.vlaanderen.be/product/1-grbgis > GRB Adp (administratief  perceel) > geen versnijding > GML > recenste versie
   - Rename the .gml file in the GML folder to parcelsfulldownload.xml
   - Upload GML in S3 > basisregisters-prd-building-grb-uploads > parcelmigration > parcelsfulldownload.xml
-- Before starting migration, the address `detailsv2` projection (address registry) needs to be up to date.
+- **Before starting migration**, the address `detailsv2` projection (address registry) needs to be up to date.
 - Run migration.
-- Insert a record in `GrbImporter.RunHistory` and set the `ToDate` to the date of the downloaded GRB ADP file. THhs way the importer knows where to start next run from. The from date can be any date in the past (e.g. 01-01-1970).
-- Start the Consumer.
-- Start the Projections. Follow the same process as starting the Producer (see above). Set the position (before, but close) to the start of the migration events, see ProjectionStates of the legacy projections. The position should be set for:   
+- Insert a record in `GrbImporter.RunHistory` and set the `ToDate` to the date of the downloaded GRB ADP file. This way the importer will know where to start next run from (one of the last steps). The from date can be any date in the past (e.g. 01-01-1970). During the last migration exercise, the parcel-importer-grb was run manually (schedule to 1 minute) to let EF migrations create the previously mentioned DB table. The process will immediately crash. After the EF migrations have run, disable the scheduled task again.
+- Start the (Address) Consumer.
+- Start the Projections. This can be done in parallel with the consumer. Follow the same process as starting the Producer (see above). Set the position (before, but close) to the start of the migration events, see ProjectionStates of the legacy projections. The position should be set for:   
   - `[parcel-registry].[ParcelRegistryLegacy].[ProjectionStates]`:
     - `ParcelRegistry.Projections.Legacy.ParcelDetailV2.ParcelDetailV2Projections`
   - `[parcel-registry].[ParcelRegistryExtract].[ProjectionStates]`
@@ -168,13 +168,14 @@ Assuming CRAB has been disabled we can take the following steps in order.
 - Once the projections are finished, compare the parcel v1 and v2 details tables, see query in Doorlooptijd Confluence page. The list of not migrated parcel CapaKey's should be passed to business.
 - Wait till consumers are caught up. (be sure address has produced all events)
 - Enable the Read API.
-- Enable cache after producer has finished.
+- Enable cache **after the producer has finished**.
 - Start producer snapshot oslo. Follow the same process as starting the Producer (see above).
 - Start projections-backoffice (create tables)
   - Stop projections-backoffice (wait till stopped)
   - Set position in projection state
   - Start Service again
 - Enable the GRB Importer once the Consumer is caught up.
+- Setup KSQL.
 
 # Road
 - Ensure all required changes are in the application-definitions branch `rr-migration-acc-to-prd`
