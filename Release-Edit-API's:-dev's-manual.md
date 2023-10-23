@@ -226,3 +226,6 @@ Assuming CRAB has been disabled we can take the following steps in order.
 
 ## Site
 - Enable producers/consumers on the website (`-content` repo)
+
+## Scaling
+- All API's should be (auto) scaled including public API and should have a minimum of 2 instances running.
