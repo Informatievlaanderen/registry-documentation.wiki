@@ -9,6 +9,7 @@ These release notes document all functionality from a technical point of view.
 * Feature(streetname): add rename streetname.
 * Fix(address): preparing data for fixing the HouseNumber underscore label in WMS.
 * Perf(address): small performance improvements for addressmatch.
+* Perf: all endpoints where `offset` can be used will be limited to 1000000 offset.
 
 ## Advice
 
