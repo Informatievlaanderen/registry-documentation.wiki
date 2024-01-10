@@ -5,6 +5,7 @@ These release notes document all functionality from a technical point of view.
 ## Changes
 
 * Feature(address): loosen the regex for boxnumbers.
+* Feature(streetname): add rename streetname.
 * Fix(address): preparing data for fixing the HouseNumber underscore label in WMS.
 
 
