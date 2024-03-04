@@ -5,10 +5,19 @@
 
 #### Huidige Release
 
-* [Release 2024-03-04](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2024-03-04)
+* [Release 2024-03-04](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2024%E2%80%9003%E2%80%9004)
 
 #### Archief
 
+* [Release 2024-03-04](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2024%E2%80%9003%E2%80%9004)
+* [Release 2024-02-19](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2024%E2%80%9002%E2%80%9019)
+* [Release 2024-02-05](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2024%E2%80%9002%E2%80%9005)
+* [Release 2024-01-18](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2024%E2%80%9001%E2%80%9018)
+* [Release 2023-12-11](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2023%E2%80%9012%E2%80%9011)
+* [Release 2023-11-27](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2023%E2%80%9011%E2%80%9027)
+* [Release 2023-10-16](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2023%E2%80%9010%E2%80%9016)
+* [Release 2023-09-29](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2023-09-29)
+* [Release 2023-04-18](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2023-04-18)
 * [Release 2023-04-05](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2023-04-05)
 * [Release 2023-03-21](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2023-03-21)
 * [Release 2023-03-07](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2023-03-07)
