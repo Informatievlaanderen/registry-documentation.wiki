@@ -5,7 +5,7 @@
 
 #### Huidige Release
 
-* [Release 2025-11-04](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2025%E2%80%9010%E2%80%9030)
+* [Release 2025-11-04](https://github.com/Informatievlaanderen/registry-documentation/wiki/Release-2025%E2%80%9011%E2%80%9004)
 
 #### Archief
 
